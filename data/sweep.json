@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-11-23T12:16:29Z",
+  "generated": "2026-11-30T13:36:28Z",
   "runner": "github-actions",
-  "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/45172072741",
+  "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/46429731562",
   "browser_rendered": 5
  },
  "apps": {
@@ -26,9 +26,11 @@
      "ai.smithery/kodey-ai-salesforce-mcp-kodey",
      "ai.smithery/kodey-ai-salesforce-mcp-minimal",
      "ai.smithery/kodey-ai-salesforce-mcp-server",
+     "ai.sprites/salesforce",
      "cloud.serpent/salesforce-devops",
      "com.devart/mcp-salesforce",
      "com.devart/mcp-salesforcemc",
+     "com.mambabuilt/mcp-hubspot-salesforce-partner-directory",
      "com.modevc/firm-salesforce-ventures",
      "dev.workers.selbyventurecap.cf-worker/apollo-salesforce-mapper",
      "io.github.PranavNagrecha/salesforce-intelligence",
@@ -37,9 +39,7 @@
      "io.github.aaronsb/salesforce-cloud",
      "io.github.mindstone/mcp-server-salesforce",
      "io.github.pipeworx-io/salesforce",
-     "io.github.semwalajay83-sem/salesforce-metadata-mcp",
-     "io.github.wyre-technology/salesforce-mcp",
-     "io.mtdt/salesforce-devops"
+     "io.github.semwalajay83-sem/salesforce-metadata-mcp"
     ]
    },
    "catalog": {
@@ -72,24 +72,23 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=hubspot",
      "status": 200,
      "robots_ok": true,
-     "chars": 43462
+     "chars": 29669
     }
    ],
    "registry": {
     "query": "HubSpot",
     "vendor_entries": [],
     "other_entries": [
+     "ai.sprites/hubspot",
      "com.edgethirteen.www/hubspot-dbv",
+     "com.mambabuilt/mcp-hubspot-salesforce-partner-directory",
      "com.pronovahq/pronova-sales-hubspot",
      "dev.wirecat/hubspot-cli",
      "io.github.Centrify-Internal/hubspot-integrations-mcp",
      "io.github.M-Pineapple/hubspot-auditor",
      "io.github.Servosity/hubspot-mcp",
      "io.github.danielpopamd/hubspot-mcp",
-     "io.github.mindstone/mcp-server-hubspot",
-     "io.github.mrfentmen/hubspot-mcp",
-     "io.github.ohneben/hubspot-mcp",
-     "io.github.pipeworx-io/hubspot"
+     "io.github.mindstone/mcp-server-hubspot"
     ]
    },
    "catalog": {
@@ -107,7 +106,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 46269
+   "evidence_chars": 32476
   },
   "3": {
    "id": 3,
@@ -123,13 +122,14 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pipedrive",
      "status": 200,
      "robots_ok": true,
-     "chars": 44911
+     "chars": 44817
     }
    ],
    "registry": {
     "query": "Pipedrive",
     "vendor_entries": [],
     "other_entries": [
+     "ai.sprites/pipedrive",
      "io.github.Servosity/pipedrive-mcp",
      "io.github.ckalima/pipedrive-mcp-server",
      "io.github.mmedum/pipedrive-mcp",
@@ -153,7 +153,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 48548
+   "evidence_chars": 48454
   },
   "4": {
    "id": 4,
@@ -169,7 +169,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=attio",
      "status": 200,
      "robots_ok": true,
-     "chars": 16642
+     "chars": 29504
     }
    ],
    "registry": {
@@ -179,8 +179,10 @@
      "ai.smithery/kaszek-kaszek-attio-mcp",
      "ai.smithery/kesslerio-attio-mcp-server",
      "ai.smithery/kesslerio-attio-mcp-server-beta",
+     "ai.sprites/attio",
      "dev.wirecat/attio-cli",
-     "io.github.kesslerio/attio-mcp-server"
+     "io.github.kesslerio/attio-mcp-server",
+     "io.usefulapi/attio"
     ]
    },
    "catalog": {
@@ -198,7 +200,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 18611
+   "evidence_chars": 31473
   },
   "5": {
    "id": 5,
@@ -316,7 +318,7 @@
      "url": "https://www.close.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 21680
+     "chars": 21698
     }
    ],
    "registry": {
@@ -327,10 +329,14 @@
     ],
     "other_entries": [
      "ai.salescloser/salescloser",
+     "com.aidatacloser/site",
      "com.atlasclose/demo",
      "com.closedmcp/closedmcp",
      "com.closefinch/closefinch",
+     "com.closercommissioncalculator/site",
      "com.disclosedby/record",
+     "com.disclosedlabs/disclosed-labs",
+     "com.fullseam/close",
      "com.getcloseknit/close-knit",
      "com.greenercloset/greener-closet",
      "com.modevc/chart-open-source-vs-closed-ai-models-gap",
@@ -348,12 +354,7 @@
      "io.github.closermethod/creator-deals-mcp",
      "io.github.closermethod/newsletter-growth-mcp",
      "io.github.closermethod/outbound-engine-mcp",
-     "io.github.closermethod/outreach-deliverability-mcp",
-     "io.github.closermethod/personal-brand-mcp",
-     "io.github.closermethod/social-media-manager-mcp",
-     "io.github.closermethod/ugc-brief-mcp",
-     "io.github.disclose/lookup-disclose-io",
-     "io.github.dylanc1317-create/leadcloser-mcp"
+     "io.github.closermethod/outreach-deliverability-mcp"
     ]
    },
    "catalog": {
@@ -371,7 +372,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 24679
+   "evidence_chars": 24697
   },
   "9": {
    "id": 9,
@@ -459,7 +460,7 @@
      "url": "https://developer.zendesk.com/api-reference/",
      "status": 200,
      "robots_ok": true,
-     "chars": 3274
+     "chars": 3284
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk",
@@ -492,7 +493,7 @@
     "OAuth2": true,
     "Basic": false
    },
-   "evidence_chars": 39421
+   "evidence_chars": 39431
   },
   "12": {
    "id": 12,
@@ -508,7 +509,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=intercom",
      "status": 200,
      "robots_ok": true,
-     "chars": 10595
+     "chars": 11734
     }
    ],
    "registry": {
@@ -535,7 +536,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 12834
+   "evidence_chars": 13973
   },
   "13": {
    "id": 13,
@@ -545,7 +546,7 @@
      "url": "https://developers.freshdesk.com/api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 619084
+     "chars": 620836
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk",
@@ -580,7 +581,7 @@
    "corroboration": {
     "Basic": true
    },
-   "evidence_chars": 654428
+   "evidence_chars": 656180
   },
   "14": {
    "id": 14,
@@ -590,13 +591,13 @@
      "url": "https://dev.frontapp.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 10471
+     "chars": 10472
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=front",
      "status": 200,
      "robots_ok": true,
-     "chars": 37106
+     "chars": 32238
     }
    ],
    "registry": {
@@ -609,7 +610,9 @@
      "ai.servicefront/front-desk",
      "app.frontierstack/frontierstack",
      "app.simfuse/esim-storefront",
+     "au.com.unicornlab/storefront",
      "co.frontierresearch/frontier",
+     "co.frontierresearch/frontier-paid",
      "co.pressfront/trace",
      "com.25karats/storefront",
      "com.a2awire/data-hacker-news-front-page-tech-news",
@@ -619,17 +622,14 @@
      "com.fronterasignal/frontera-signal",
      "com.frontic/ui",
      "com.frontiercrown.signer/nostr-signer",
+     "com.frontiertechintelligence.www/companies",
      "com.frontlatch/gateway",
      "com.frontofgoal/odds-api",
      "com.frontrowtickets/frontrowtickets-mcp",
      "com.frontsentinel/domain-security",
      "com.frontstat/visibility",
      "com.jobsfrontrunner/jobs",
-     "com.jpyc-service/ec-storefront",
-     "com.lapxuongtihon/storefront",
-     "com.lowtoxgear/storefront",
-     "com.mareaalcalina/storefront",
-     "com.modernmustardseed/ai-front-door"
+     "com.jpyc-service/ec-storefront"
     ]
    },
    "catalog": {
@@ -647,7 +647,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 47578
+   "evidence_chars": 42711
   },
   "15": {
    "id": 15,
@@ -657,7 +657,7 @@
      "url": "https://docs.usepylon.com/pylon-docs/developer/api.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 3272
+     "chars": 3400
     }
    ],
    "registry": {
@@ -686,7 +686,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 3272
+   "evidence_chars": 3400
   },
   "16": {
    "id": 16,
@@ -702,7 +702,9 @@
    "registry": {
     "query": "LiveAgent",
     "vendor_entries": [],
-    "other_entries": []
+    "other_entries": [
+     "io.usefulapi/liveagent"
+    ]
    },
    "catalog": {
     "found": null,
@@ -736,17 +738,17 @@
      "url": "https://www.plain.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 8276
+     "chars": 8294
     }
    ],
    "registry": {
     "query": "Plain",
     "vendor_entries": [
-     "com.plain/mcp",
-     "insurance.plain/mcp"
+     "com.plain/mcp"
     ],
     "other_entries": [
      "ai.livecore/voiceover-tts-dubbing-translate-lip-sync-audio-music-sfx-silence-ffmpeg-remotion-capcut-descript-opus-premiere-after-effects-ugc-faceless-explainer-promo-montage-thumbnail-watermark-blur",
+     "ai.mrcto/plainlist",
      "ai.plainvoice/mcp",
      "ai.smithery/plainyogurt21-clintrials-mcp",
      "ai.smithery/plainyogurt21-sec-edgar-mcp",
@@ -758,21 +760,22 @@
      "com.plainfreight/quotes",
      "com.plainquant/plainquant",
      "com.plainradar/news",
+     "com.plainrecordlabs/cancelled-us-trademarks",
      "com.plainrecordlabs/company-jobs-feed",
      "com.plainrecordlabs/docs-to-markdown",
      "com.plainrecordlabs/federal-contract-opportunities",
+     "com.plainrecordlabs/image-upscaler",
      "com.plainrecordlabs/official-release-calendar",
      "com.plainrecordlabs/sec-form-d-funding",
+     "com.plainrecordlabs/uk-companies-house-filter",
+     "com.plainrecordlabs/visa-sponsor-jobs",
      "com.plainrecords/us-recalls-food-products-vehicles",
      "com.plainrouter/mcp",
      "com.ppftec/bandplain",
      "dev.changefeed/transaction-explainer",
      "dev.plainmail/mail",
      "dev.workers.exportitnow.plainport/plainport",
-     "dev.workers.mike-tusa.plaingrade-api/plaingrade-api",
-     "guide.plainly/mcp",
-     "io.ceadigital/cfpb-consumer-complaints",
-     "io.github.AyodejiOO/plain-ayi"
+     "dev.workers.mike-tusa.plaingrade-api/plaingrade-api"
     ]
    },
    "catalog": {
@@ -789,7 +792,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 10888
+   "evidence_chars": 10906
   },
   "18": {
    "id": 18,
@@ -799,7 +802,7 @@
      "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
      "status": 200,
      "robots_ok": true,
-     "chars": 8490
+     "chars": 8516
     }
    ],
    "registry": {
@@ -821,7 +824,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 8490
+   "evidence_chars": 8516
   },
   "19": {
    "id": 19,
@@ -914,9 +917,11 @@
      "ai.wakeshift/slackline",
      "ai.waystation/slack",
      "co.civai.nova/mcp-slack_android",
+     "co.opensay/slack-mcp",
      "com.insightfulpipe/slack",
      "com.mcparmory/slack",
      "com.pulsemcp/slack",
+     "dev.wirecat/slack-cli",
      "io.github.CSOAI-ORG/slack-enterprise-mcp",
      "io.github.Th3Slack3r/slacking-biz",
      "io.github.Th3Slack3r/urflrealtor-mcp",
@@ -964,9 +969,11 @@
     "query": "Twilio",
     "vendor_entries": [],
     "other_entries": [
+     "io.github.apifymcpfactory-droid/twilio-jobs-api",
      "io.github.codespar/mcp-twilio",
      "io.github.mrfentmen/twilio-mcp-server",
-     "io.github.pipeworx-io/twilio"
+     "io.github.pipeworx-io/twilio",
+     "io.usefulapi/twilio"
     ]
    },
    "catalog": {
@@ -1033,15 +1040,21 @@
     "query": "Lark",
     "vendor_entries": [],
     "other_entries": [
+     "ai.claritysearch/clark",
      "ai.meetlark/mcp-server",
+     "art.pixelark/pixelark",
+     "com.cuelark/data",
      "com.cuelark/tools",
      "com.larkella/larkella",
+     "com.larkforth.mcp/apprenticeships",
+     "com.skedlark/skedlark",
      "com.splark/splark",
      "dev.workers.cybermax-tools.cybermax/logolark",
      "io.github.brandonclark1996-design/toolrank",
      "io.github.clarkthomas/clearlot",
      "io.github.devon-clarkk/engraphy",
      "io.github.getlarkwright/aiops-field-notes-mcp",
+     "io.github.getlarkwright/home-net-doctor",
      "io.github.getlarkwright/netip-mcp",
      "io.github.getlarkwright/netops-field-notes-mcp",
      "io.github.getlarkwright/secops-field-notes-mcp",
@@ -1114,7 +1127,7 @@
      "url": "https://docs.discord.com/developers/reference",
      "status": 200,
      "robots_ok": true,
-     "chars": 24208
+     "chars": 24212
     }
    ],
    "registry": {
@@ -1129,15 +1142,16 @@
      "com.discordservers/search",
      "com.discordtimestampgen/discord-timestamp",
      "com.discortics/discord-bot",
+     "com.mambabuilt/mcp-discord-server-directory",
+     "com.mr-bridge/discord-mcp-server",
+     "dev.1social/discord",
      "dev.cotlet/discord",
      "io.disdex/discord-servers",
      "io.github.DasRed/discord-mcp",
      "io.github.DockerDiscordControl/timergy",
+     "io.github.Nirlep5252/bond-discord-mcp",
      "io.github.Oratorian/discord-node-mcp",
-     "io.github.OrygnsCode/discord-mcp",
-     "io.github.PaSympa/discord-mcp",
-     "io.github.TheStreamCode/discord-management-mcp",
-     "io.github.cappyeo/discord-mcp"
+     "io.github.OrygnsCode/discord-mcp"
     ]
    },
    "catalog": {
@@ -1155,7 +1169,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 24208
+   "evidence_chars": 24212
   },
   "27": {
    "id": 27,
@@ -1165,7 +1179,7 @@
      "url": "https://core.telegram.org/bots/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 524757
+     "chars": 525444
     }
    ],
    "registry": {
@@ -1179,15 +1193,15 @@
      "com.insightfulpipe/telegram",
      "com.jojapi/telegram",
      "com.limzo/telegram-group-stats",
+     "com.mambabuilt/mcp-telegram-channel-messages",
      "com.sendseven/whatsapp-instagram-telegram-sms-messenger-email",
      "com.telegramtometatrader/ttmt",
      "dev.1social/telegram",
+     "dev.workers.pomlabs.pom-data-api/telegram-channel-scraper",
      "io.github.AndreySukhanov/summarix-telegram",
      "io.github.AnshumanAtrey/telegram-channel-scraper",
      "io.github.ChatPush/whatsapp-telegram-max-sms",
-     "io.github.GeiserX/telegram-archive-mcp",
-     "io.github.GhostPawJS/telegram",
-     "io.github.JustJuice55/telegram-catalog"
+     "io.github.GeiserX/telegram-archive-mcp"
     ]
    },
    "catalog": {
@@ -1204,7 +1218,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 524757
+   "evidence_chars": 525444
   },
   "28": {
    "id": 28,
@@ -1214,7 +1228,7 @@
      "url": "https://developers.facebook.com/docs/whatsapp",
      "status": 200,
      "robots_ok": true,
-     "chars": 12940
+     "chars": 12970
     }
    ],
    "registry": {
@@ -1237,7 +1251,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 12940
+   "evidence_chars": 12970
   },
   "29": {
    "id": 29,
@@ -1289,7 +1303,7 @@
      "url": "https://developer.vonage.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 9220
+     "chars": 9009
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage",
@@ -1322,7 +1336,7 @@
     "Basic": false,
     "Other": true
    },
-   "evidence_chars": 9944
+   "evidence_chars": 9733
   },
   "31": {
    "id": 31,
@@ -1364,7 +1378,7 @@
      "url": "https://developers.facebook.com/docs/marketing-apis",
      "status": 200,
      "robots_ok": true,
-     "chars": 26521
+     "chars": 26543
     }
    ],
    "registry": {
@@ -1386,7 +1400,7 @@
    "corroboration": {
     "OAuth2": false
    },
-   "evidence_chars": 26521
+   "evidence_chars": 26543
   },
   "33": {
    "id": 33,
@@ -1440,7 +1454,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=gohighlevel",
      "status": 200,
      "robots_ok": true,
-     "chars": 3782
+     "chars": 4602
     }
    ],
    "registry": {
@@ -1448,6 +1462,7 @@
     "vendor_entries": [],
     "other_entries": [
      "ai.makebox.mcp/gohighlevel",
+     "ai.sprites/gohighlevel",
      "dev.cotlet/gohighlevel"
     ]
    },
@@ -1466,7 +1481,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 5901
+   "evidence_chars": 6721
   },
   "35": {
    "id": 35,
@@ -1522,13 +1537,13 @@
      "url": "https://developers.klaviyo.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 4032
+     "chars": 4068
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=klaviyo",
      "status": 200,
      "robots_ok": true,
-     "chars": 10392
+     "chars": 12427
     }
    ],
    "registry": {
@@ -1539,7 +1554,8 @@
      "com.mcparmory/klaviyo",
      "io.github.mrfentmen/klaviyo-mcp",
      "io.github.pipeworx-io/klaviyo",
-     "io.scalably/klaviyo-mcp"
+     "io.scalably/klaviyo-mcp",
+     "io.usefulapi/klaviyo"
     ]
    },
    "catalog": {
@@ -1557,7 +1573,7 @@
     "API key": true,
     "OAuth2": false
    },
-   "evidence_chars": 14425
+   "evidence_chars": 16496
   },
   "37": {
    "id": 37,
@@ -1615,7 +1631,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pinterest",
      "status": 200,
      "robots_ok": true,
-     "chars": 32481
+     "chars": 32939
     }
    ],
    "registry": {
@@ -1658,7 +1674,7 @@
    "corroboration": {
     "OAuth2": false
    },
-   "evidence_chars": 34158
+   "evidence_chars": 34616
   },
   "39": {
    "id": 39,
@@ -1683,6 +1699,7 @@
      "com.quarralabs/threads-scraper",
      "com.redthreadsec/redthread",
      "dev.1social/threads",
+     "dev.workers.pomlabs.pom-data-api/threads-scraper",
      "io.github.Digital-Threads/token-pilot",
      "io.github.abdulrahimiqbal/dreamthreads",
      "io.github.lergassy/threads",
@@ -1763,6 +1780,7 @@
      "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
      "ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp",
      "ai.gossiper/shopify-admin-mcp",
+     "ai.sprites/shopify",
      "app.bestappify/shopify-app-store",
      "com.b2bprofileapi/b2b-shopify-merchant-company-profile-mcp",
      "com.hasdata/shopify",
@@ -1784,10 +1802,7 @@
      "io.github.A1-x-Tech/mcp-shopify-admin",
      "io.github.Ivansky1/shopify-csv-catalog-check",
      "io.github.Monkeydscraping/shopify-catalog-monitor",
-     "io.github.Monkeydscraping/shopify-size-availability-audit",
-     "io.github.PrometheusAgency/shopify-app-store-scraper",
-     "io.github.akhilrajesh213/shopify-mcp-server",
-     "io.github.alex-brecher/shopify-multi-store"
+     "io.github.Monkeydscraping/shopify-size-availability-audit"
     ]
    },
    "catalog": {
@@ -1815,13 +1830,13 @@
      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 5866
+     "chars": 5989
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce",
      "status": 200,
      "robots_ok": true,
-     "chars": 24036
+     "chars": 30387
     }
    ],
    "registry": {
@@ -1832,10 +1847,14 @@
      "com.insightfulpipe/woocommerce",
      "dev.cotlet/woocommerce",
      "io.github.AmitGurbani/mcp-server-woocommerce",
+     "io.github.Mr-Wolf-Dev/woocommerce-store-intel-mcp-server",
+     "io.github.dtrn2048/talk-to-my-shop-woocommerce",
      "io.github.fxjima/shopify-woocommerce-store-intelligence",
      "io.github.pipeworx-io/woocommerce",
      "io.github.sadrmanesh/woocommerce-mcp",
-     "io.github.wppoland/woocommerce-mcp"
+     "io.github.storewatch-tools/woocommerce-monitor",
+     "io.github.wppoland/woocommerce-mcp",
+     "io.usefulapi/woocommerce"
     ]
    },
    "catalog": {
@@ -1855,7 +1874,7 @@
     "Basic": false,
     "Other": false
    },
-   "evidence_chars": 29903
+   "evidence_chars": 36377
   },
   "43": {
    "id": 43,
@@ -1865,7 +1884,7 @@
      "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
      "status": 200,
      "robots_ok": true,
-     "chars": 44311
+     "chars": 44343
     }
    ],
    "registry": {
@@ -1890,7 +1909,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 44311
+   "evidence_chars": 44343
   },
   "44": {
    "id": 44,
@@ -2019,7 +2038,7 @@
      "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 4124
+     "chars": 4238
     }
    ],
    "registry": {
@@ -2046,7 +2065,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 4124
+   "evidence_chars": 4238
   },
   "48": {
    "id": 48,
@@ -2057,7 +2076,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 5,
-     "browser_chars": 131044
+     "browser_chars": 132798
     }
    ],
    "registry": {
@@ -2082,7 +2101,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 131044
+   "evidence_chars": 132798
   },
   "49": {
    "id": 49,
@@ -2092,7 +2111,7 @@
      "url": "https://developer-docs.amazon.com/sp-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 6134
+     "chars": 6032
     }
    ],
    "registry": {
@@ -2128,7 +2147,7 @@
    "corroboration": {
     "OAuth2": false
    },
-   "evidence_chars": 6134
+   "evidence_chars": 6032
   },
   "50": {
    "id": 50,
@@ -2136,9 +2155,9 @@
    "links": [
     {
      "url": "https://fanbasis.com",
-     "status": 200,
-     "robots_ok": true,
-     "chars": 6573
+     "status": null,
+     "robots_ok": false,
+     "chars": 0
     }
    ],
    "registry": {
@@ -2162,7 +2181,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 6573
+   "evidence_chars": 0
   },
   "51": {
    "id": 51,
@@ -2172,7 +2191,7 @@
      "url": "https://docs.dataforseo.com/v3/auth/",
      "status": 200,
      "robots_ok": true,
-     "chars": 13391
+     "chars": 13394
     },
     {
      "url": "https://github.com/dataforseo/mcp-server-typescript",
@@ -2203,7 +2222,7 @@
    "corroboration": {
     "Basic": true
    },
-   "evidence_chars": 26946
+   "evidence_chars": 26949
   },
   "52": {
    "id": 52,
@@ -2288,7 +2307,7 @@
      "url": "https://docs.mrscraper.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 5730
+     "chars": 6008
     }
    ],
    "registry": {
@@ -2312,7 +2331,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 5730
+   "evidence_chars": 6008
   },
   "55": {
    "id": 55,
@@ -2322,7 +2341,7 @@
      "url": "https://docs.apify.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 3989
+     "chars": 3992
     }
    ],
    "registry": {
@@ -2349,7 +2368,7 @@
     "API key": false,
     "OAuth2": false
    },
-   "evidence_chars": 3989
+   "evidence_chars": 3992
   },
   "56": {
    "id": 56,
@@ -2507,7 +2526,7 @@
      "url": "https://www.clay.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 27165
+     "chars": 27178
     }
    ],
    "registry": {
@@ -2515,6 +2534,7 @@
     "vendor_entries": [],
     "other_entries": [
      "app.clayware/clayware",
+     "app.magiclayers/magiclayers",
      "com.mambabuilt/mcp-clay-to-instantly-smartlead-push",
      "io.github.albemarlestudio/clayre",
      "io.github.clay-swartz/pennyrail",
@@ -2524,6 +2544,7 @@
      "io.github.clayton/docdiffai",
      "io.github.claytono/go-unifi-mcp",
      "io.github.grayclayton/aetre-mcp",
+     "io.github.mrfentmen/clay-bar-guide-mcp",
      "io.github.vincentzhang15/claycut"
     ]
    },
@@ -2541,7 +2562,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 27165
+   "evidence_chars": 27178
   },
   "61": {
    "id": 61,
@@ -2560,6 +2581,7 @@
     "other_entries": [
      "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
      "ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp",
+     "ai.sidetrip.connect/github",
      "ai.smithery/Hint-Services-obsidian-github-mcp",
      "ai.smithery/saidsef-mcp-github-pr-issue-analyser",
      "ai.smithery/smithery-ai-github",
@@ -2570,6 +2592,7 @@
      "com.githubcard/mcp",
      "com.mambabuilt/mcp-github-followers-following-export",
      "com.mambabuilt/mcp-github-organization-signal-scanner",
+     "com.mambabuilt/mcp-github-repo-search",
      "com.mcparmory/github",
      "com.robinsonaisystems/github",
      "com.thenextgennexus/github-mcp-server",
@@ -2577,13 +2600,10 @@
      "dev.agentdiet/github-audit",
      "dev.reapx/github-repos",
      "io.github.000safah000-ai/blackhawk-mcp",
-     "io.github.0200project/base-transaction-decoder",
-     "io.github.02inf/opencomment-ai",
-     "io.github.0580iris-lang/x711-gas-station",
-     "io.github.06ketan/medium-ops",
-     "io.github.06ketan/slideshot",
-     "io.github.06ketan/substack-ops",
-     "io.github.076923/vecscope"
+     "io.github.000takahashi/menzei-check",
+     "io.github.000takahashi/shohizei-check",
+     "io.github.000takahashi/yunyu-rieki",
+     "io.github.0200project/base-transaction-decoder"
     ]
    },
    "catalog": {
@@ -2612,13 +2632,13 @@
      "url": "https://vercel.com/docs/rest-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 74102
+     "chars": 74455
     },
     {
      "url": "https://vercel.com/docs/mcp/vercel-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 17296
+     "chars": 15349
     }
    ],
    "registry": {
@@ -2641,6 +2661,7 @@
      "app.vercel.codigo07/human-verification-peru",
      "app.vercel.control-your-tesla/control-your-tesla",
      "app.vercel.exploitwatch-kappa/exploitwatch",
+     "app.vercel.fable-drop-nine/fable-drop",
      "app.vercel.filingcheck-bot/filingcheck",
      "app.vercel.flightsweeper-webmcp/public",
      "app.vercel.fork-for-agents/fork",
@@ -2651,12 +2672,9 @@
      "app.vercel.indo-news-api/news",
      "app.vercel.interesting-concepts-ventures/threadkeep",
      "app.vercel.jestsprout/jestsprout",
+     "app.vercel.kane-beam/beam",
      "app.vercel.krankenkasse-copilot/krankenkasse-copilot",
-     "app.vercel.mare-liberum/sea",
-     "app.vercel.olothea-research/olothea",
-     "app.vercel.ora-x402-gateway/sensations-mergulho",
-     "app.vercel.pass-through-tax-rules/pass-through-tax-rules",
-     "app.vercel.personalized-gifts-guide/gift-catalog"
+     "app.vercel.mare-liberum/sea"
     ]
    },
    "catalog": {
@@ -2674,7 +2692,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 91399
+   "evidence_chars": 89805
   },
   "63": {
    "id": 63,
@@ -2703,6 +2721,8 @@
      "app.netlify.meinlem/nexo",
      "app.netlify.meinlem2/nexo",
      "app.netlify.micropay-test-suite/micropay-test-suite",
+     "app.netlify.monimaker-tools/monimaker",
+     "app.netlify.penny-link-preview/link-tools",
      "app.netlify.shigoto-dogu/order-eval",
      "app.netlify.tenderdelta/tenders",
      "app.netlify.thechesscoach/chess-coach",
@@ -2739,7 +2759,7 @@
      "url": "https://developers.cloudflare.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 408085
+     "chars": 409455
     }
    ],
    "registry": {
@@ -2763,6 +2783,7 @@
      "com.trycloudflare.emails-ship-peninsula-deliver/registry-verifier-target-b",
      "com.trycloudflare.expanded-oven-hardwood-cheque/trc20-instruments",
      "com.trycloudflare.favor-skilled-ben-plugin/prooffetch",
+     "com.trycloudflare.invalid-diagram-coating-unlock/mythos-agent-toolkit",
      "com.trycloudflare.mai-menu-institution-cindy/uptime-marketplace",
      "com.trycloudflare.managers-backup-dolls-seasons/dime-experiment-tools",
      "com.trycloudflare.manner-ends-conditional-biggest/uptime-marketplace",
@@ -2773,7 +2794,10 @@
      "com.trycloudflare.urgent-clean-occupied-catalogs/yultrace-audit",
      "com.trycloudflare.urgent-clean-occupied-catalogs/yultrace-bounty-feed",
      "com.trycloudflare.virtually-badge-trade-university/uptime-marketplace",
+     "dev.workers.apexlabs-cloudflare.pageguard/pageguard",
      "dev.workers.apexlabs-cloudflare.pagetext/pagetext",
+     "dev.workers.apexlabs-cloudflare.phishhop/phishhop",
+     "dev.workers.boamp-agent-x402-cloudflare.agent-market-public/agent-market",
      "io.github.ANAMIZED/x402-cloudflare-starter",
      "io.github.Ayo-Fam/mcp-cloudflare-dns",
      "io.github.Evozim/cloudflare-turnstile-bypass-mcp",
@@ -2794,7 +2818,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 408085
+   "evidence_chars": 409455
   },
   "65": {
    "id": 65,
@@ -2804,7 +2828,7 @@
      "url": "https://supabase.com/docs",
      "status": 200,
      "robots_ok": true,
-     "chars": 5175
+     "chars": 5354
     }
    ],
    "registry": {
@@ -2817,9 +2841,11 @@
      "ai.smithery/pinion05-supabase-mcp-lite",
      "ai.waystation/supabase",
      "io.github.Tthanh2k6/supabase-rls-check",
+     "io.github.chaseakub/rattlecheck-supabase-migration-review",
      "io.github.mcp-dir/supabase-mcp",
      "io.github.mrfentmen/supabase-mcp",
-     "io.github.sadri-dridi/supabase-url-shape"
+     "io.github.sadri-dridi/supabase-url-shape",
+     "io.usefulapi/supabase"
     ]
    },
    "catalog": {
@@ -2837,7 +2863,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 5175
+   "evidence_chars": 5354
   },
   "66": {
    "id": 66,
@@ -2887,13 +2913,13 @@
      "url": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
      "status": 200,
      "robots_ok": true,
-     "chars": 15333
+     "chars": 16565
     },
     {
      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 68264
+     "chars": 68241
     }
    ],
    "registry": {
@@ -2909,7 +2935,8 @@
      "io.github.sadri-dridi/snowflake-shape",
      "io.github.sadri-dridi/snowflake-ts",
      "io.github.sadri-dridi/snowflake-ts2",
-     "io.github.sadri-dridi/snowflake-worker"
+     "io.github.sadri-dridi/snowflake-worker",
+     "io.usefulapi/snowflake"
     ]
    },
    "catalog": {
@@ -2928,7 +2955,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 83598
+   "evidence_chars": 84807
   },
   "68": {
    "id": 68,
@@ -2938,13 +2965,13 @@
      "url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
      "status": 200,
      "robots_ok": true,
-     "chars": 14180
+     "chars": 14183
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb",
      "status": 200,
      "robots_ok": true,
-     "chars": 561587
+     "chars": 613966
     }
    ],
    "registry": {
@@ -2971,7 +2998,7 @@
     "Other": true,
     "OAuth2": true
    },
-   "evidence_chars": 575768
+   "evidence_chars": 628150
   },
   "69": {
    "id": 69,
@@ -2981,7 +3008,7 @@
      "url": "https://docs.datadoghq.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 17477
+     "chars": 17527
     }
    ],
    "registry": {
@@ -3008,7 +3035,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 17477
+   "evidence_chars": 17527
   },
   "70": {
    "id": 70,
@@ -3077,13 +3104,13 @@
      "com.insightfulpipe/notion",
      "com.mcparmory/notion",
      "dev.wirecat/notion-cli",
+     "io.github.BiteFoundry/notion",
      "io.github.ai-aviate/better-notion",
      "io.github.awkoy/notion-mcp-server",
      "io.github.cphoskins/notion-full-mcp",
      "io.github.imgul/notion-arena",
      "io.github.infoinlet-marketplace/mcp-notion",
-     "io.github.misterwigglesworth/easy-notion",
-     "io.github.n24q02m/better-notion-mcp"
+     "io.github.misterwigglesworth/easy-notion"
     ]
    },
    "catalog": {
@@ -3118,7 +3145,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=airtable",
      "status": 200,
      "robots_ok": true,
-     "chars": 31467
+     "chars": 33478
     }
    ],
    "registry": {
@@ -3134,7 +3161,8 @@
      "io.github.domdomegg/airtable-mcp-server",
      "io.github.mrfentmen/airtable-mcp",
      "io.github.pipeworx-io/airtable",
-     "io.github.rashidazarang/airtable-mcp"
+     "io.github.rashidazarang/airtable-mcp",
+     "io.usefulapi/airtable"
     ]
    },
    "catalog": {
@@ -3152,7 +3180,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 35914
+   "evidence_chars": 37925
   },
   "73": {
    "id": 73,
@@ -3211,7 +3239,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 393,
-     "browser_chars": 1337
+     "browser_chars": 1999
     }
    ],
    "registry": {
@@ -3226,6 +3254,7 @@
      "io.github.MrRefactoring/atlassian-dc-mcp-jira",
      "io.github.Servosity/jira-service-management-mcp",
      "io.github.aaronsb/jira-cloud",
+     "io.github.agentome-ai/jira-cloud-admin-mcp",
      "io.github.b1ff/atlassian-dc-mcp-jira"
     ]
    },
@@ -3244,7 +3273,7 @@
     "OAuth2": false,
     "Basic": false
    },
-   "evidence_chars": 1337
+   "evidence_chars": 1999
   },
   "75": {
    "id": 75,
@@ -3435,7 +3464,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=smartsheet",
      "status": 200,
      "robots_ok": true,
-     "chars": 28679
+     "chars": 31719
     }
    ],
    "registry": {
@@ -3461,7 +3490,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 30328
+   "evidence_chars": 33368
   },
   "80": {
    "id": 80,
@@ -3486,12 +3515,7 @@
      "io.github.AnshumanAtrey/linkedin-harvester",
      "io.github.AnshumanAtrey/theharvester-osint",
      "io.github.Evozim/crypto-tax-loss-harvester-mcp",
-     "io.github.MohanVishe/mediaharvest",
-     "io.github.The-Warl0ck/harvest-mcp",
-     "io.github.devkindhq/theharvester-mcp",
-     "io.github.hulin42/keynote-harvest-mcp",
-     "io.github.jjchong5/tidyharvest-data-tools",
-     "io.github.riceharvest/ctxprune"
+     "io.github.MohanVishe/mediaharvest"
     ]
    },
    "catalog": {
@@ -3549,7 +3573,8 @@
      "io.github.pipeworx-io/stripe_connect",
      "io.github.rafaelcg/stripekit",
      "io.github.robinafaruqia/stripe-mcp",
-     "io.github.theluckystrike/stripe-billing"
+     "io.github.theluckystrike/stripe-billing",
+     "io.usefulapi/stripe"
     ]
    },
    "catalog": {
@@ -3619,13 +3644,14 @@
      "status": 202,
      "robots_ok": true,
      "chars": 0,
-     "browser_chars": 33920
+     "browser_chars": 31756
     }
    ],
    "registry": {
     "query": "Binance",
     "vendor_entries": [],
     "other_entries": [
+     "com.brainonbnb/binance-agent-id",
      "io.github.Alejandrehl/kainext-binance-mcp",
      "io.github.Evozim/binance-orderbook-mcp",
      "io.github.KumailQazi/krmaazha-binance-mcp",
@@ -3649,7 +3675,7 @@
    "corroboration": {
     "Other": true
    },
-   "evidence_chars": 33920
+   "evidence_chars": 31756
   },
   "84": {
    "id": 84,
@@ -3744,6 +3770,8 @@
     "query": "QuickBooks",
     "vendor_entries": [],
     "other_entries": [
+     "ai.deepledger/quickbooks-desktop",
+     "ai.deepledger/quickbooks-online",
      "ai.logistify/quickbooks-desktop",
      "ai.ototo/quickbooks",
      "com.caribooks/quickbooks",
@@ -3787,6 +3815,7 @@
     "query": "Xero",
     "vendor_entries": [],
     "other_entries": [
+     "ai.deepledger/xero",
      "com.getboxkite/xero-backup-export",
      "com.kipper/xero",
      "com.pilot.meridian/xero-connector",
@@ -3798,8 +3827,7 @@
      "io.github.mindstone/mcp-server-xero",
      "io.github.pipeworx-io/xero",
      "io.github.ryanzambrano/pixero",
-     "io.github.wyre-technology/xero-mcp",
-     "nz.co.invio/xero"
+     "io.github.wyre-technology/xero-mcp"
     ]
    },
    "catalog": {
@@ -3871,6 +3899,7 @@
     "other_entries": [
      "ai.adramp/google-ads",
      "com.mcparmory/ramp",
+     "com.mergeramp/mergeramp",
      "com.mudko/onramperx",
      "com.ontoramp/decision-intelligence",
      "com.ontoramp/governance-assessment",
@@ -3943,7 +3972,7 @@
      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
      "status": 200,
      "robots_ok": true,
-     "chars": 15602
+     "chars": 15614
     }
    ],
    "registry": {
@@ -3974,7 +4003,7 @@
    "corroboration": {
     "OAuth2": false
    },
-   "evidence_chars": 15602
+   "evidence_chars": 15614
   },
   "92": {
    "id": 92,
@@ -3984,7 +4013,7 @@
      "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 18506
+     "chars": 18520
     },
     {
      "url": "https://mcpservers.org/remote-mcp-servers/otter-ai",
@@ -4021,7 +4050,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 22828
+   "evidence_chars": 22842
   },
   "93": {
    "id": 93,
@@ -4037,7 +4066,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fathom",
      "status": 200,
      "robots_ok": true,
-     "chars": 31043
+     "chars": 31356
     }
    ],
    "registry": {
@@ -4073,7 +4102,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 32165
+   "evidence_chars": 32478
   },
   "94": {
    "id": 94,
@@ -4126,7 +4155,7 @@
      "url": "https://docs.reducto.ai/",
      "status": 200,
      "robots_ok": true,
-     "chars": 3009
+     "chars": 2902
     }
    ],
    "registry": {
@@ -4150,7 +4179,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 3009
+   "evidence_chars": 2902
   },
   "96": {
    "id": 96,
@@ -4160,13 +4189,13 @@
      "url": "https://docs.devin.ai/api-reference/overview",
      "status": 200,
      "robots_ok": true,
-     "chars": 6287
+     "chars": 6400
     },
     {
      "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 10905
+     "chars": 10932
     }
    ],
    "registry": {
@@ -4203,7 +4232,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 17193
+   "evidence_chars": 17333
   },
   "97": {
    "id": 97,
@@ -4213,7 +4242,7 @@
      "url": "https://higgsfield.ai/cli",
      "status": 200,
      "robots_ok": true,
-     "chars": 8748
+     "chars": 8819
     }
    ],
    "registry": {
@@ -4239,7 +4268,7 @@
     "API key": true,
     "OAuth2": false
    },
-   "evidence_chars": 8748
+   "evidence_chars": 8819
   },
   "98": {
    "id": 98,
@@ -4341,6 +4370,7 @@
      "com.grain64.sitecite/sitecite",
      "com.grain64/clearbar",
      "com.grain64/friction",
+     "com.hourgrain/hourgrain",
      "com.purplegrain/api",
      "com.scriptgrain/scriptgrain",
      "com.wavegrain/mcp",

@@ -1,4 +1,4 @@
-# Toolkit Readiness Atlas: 100 apps (2026-11-23)
+# Toolkit Readiness Atlas: 100 apps (2026-11-30)
 
 ## Findings
 - 19/100 are not yet Composio toolkits, and only 5 of them can be built today. Checked live against composio.dev/toolkits: 81 of 100 already exist. Of the 19 gaps, 5 are build-now (LiveAgent, Vonage, systeme.io, SE Ranking, Reducto), 5 buildable with caveats, 8 need outreach and 1 is a CLI wrap. The remaining work is mostly partnerships, not engineering.

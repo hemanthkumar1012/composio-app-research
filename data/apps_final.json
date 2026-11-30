@@ -73,7 +73,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=hubspot",
     "status": 200,
     "robots_ok": true,
-    "chars": 43462
+    "chars": 29669
    }
   ],
   "corroboration": {
@@ -118,7 +118,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pipedrive",
     "status": 200,
     "robots_ok": true,
-    "chars": 44911
+    "chars": 44817
    }
   ],
   "corroboration": {
@@ -163,7 +163,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=attio",
     "status": 200,
     "robots_ok": true,
-    "chars": 16642
+    "chars": 29504
    }
   ],
   "corroboration": {
@@ -323,7 +323,7 @@
     "url": "https://www.close.com/pricing",
     "status": 200,
     "robots_ok": true,
-    "chars": 21680
+    "chars": 21698
    }
   ],
   "corroboration": {
@@ -444,7 +444,7 @@
     "url": "https://developer.zendesk.com/api-reference/",
     "status": 200,
     "robots_ok": true,
-    "chars": 3274
+    "chars": 3284
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk",
@@ -495,7 +495,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=intercom",
     "status": 200,
     "robots_ok": true,
-    "chars": 10595
+    "chars": 11734
    }
   ],
   "corroboration": {
@@ -534,7 +534,7 @@
     "url": "https://developers.freshdesk.com/api/",
     "status": 200,
     "robots_ok": true,
-    "chars": 619084
+    "chars": 620836
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk",
@@ -578,13 +578,13 @@
     "url": "https://dev.frontapp.com",
     "status": 200,
     "robots_ok": true,
-    "chars": 10471
+    "chars": 10472
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=front",
     "status": 200,
     "robots_ok": true,
-    "chars": 37106
+    "chars": 32238
    }
   ],
   "corroboration": {
@@ -622,7 +622,7 @@
     "url": "https://docs.usepylon.com/pylon-docs/developer/api.md",
     "status": 200,
     "robots_ok": true,
-    "chars": 3272
+    "chars": 3400
    }
   ],
   "corroboration": {
@@ -692,8 +692,7 @@
    "kind": "toolkit"
   },
   "registry_vendor": [
-   "com.plain/mcp",
-   "insurance.plain/mcp"
+   "com.plain/mcp"
   ],
   "links": [
    {
@@ -706,7 +705,7 @@
     "url": "https://www.plain.com/pricing",
     "status": 200,
     "robots_ok": true,
-    "chars": 8276
+    "chars": 8294
    }
   ],
   "corroboration": {
@@ -743,7 +742,7 @@
     "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
     "status": 200,
     "robots_ok": true,
-    "chars": 8490
+    "chars": 8516
    }
   ],
   "corroboration": {
@@ -1049,7 +1048,7 @@
     "url": "https://docs.discord.com/developers/reference",
     "status": 200,
     "robots_ok": true,
-    "chars": 24208
+    "chars": 24212
    }
   ],
   "corroboration": {
@@ -1087,7 +1086,7 @@
     "url": "https://core.telegram.org/bots/api",
     "status": 200,
     "robots_ok": true,
-    "chars": 524757
+    "chars": 525444
    }
   ],
   "corroboration": {
@@ -1124,7 +1123,7 @@
     "url": "https://developers.facebook.com/docs/whatsapp",
     "status": 200,
     "robots_ok": true,
-    "chars": 12940
+    "chars": 12970
    }
   ],
   "corroboration": {
@@ -1210,7 +1209,7 @@
     "url": "https://developer.vonage.com",
     "status": 200,
     "robots_ok": true,
-    "chars": 9220
+    "chars": 9009
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage",
@@ -1291,7 +1290,7 @@
     "url": "https://developers.facebook.com/docs/marketing-apis",
     "status": 200,
     "robots_ok": true,
-    "chars": 26521
+    "chars": 26543
    }
   ],
   "corroboration": {
@@ -1379,7 +1378,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=gohighlevel",
     "status": 200,
     "robots_ok": true,
-    "chars": 3782
+    "chars": 4602
    }
   ],
   "corroboration": {
@@ -1463,13 +1462,13 @@
     "url": "https://developers.klaviyo.com",
     "status": 200,
     "robots_ok": true,
-    "chars": 4032
+    "chars": 4068
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=klaviyo",
     "status": 200,
     "robots_ok": true,
-    "chars": 10392
+    "chars": 12427
    }
   ],
   "corroboration": {
@@ -1551,7 +1550,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pinterest",
     "status": 200,
     "robots_ok": true,
-    "chars": 32481
+    "chars": 32939
    }
   ],
   "corroboration": {
@@ -1701,13 +1700,13 @@
     "url": "https://woocommerce.com/document/woocommerce-rest-api/",
     "status": 200,
     "robots_ok": true,
-    "chars": 5866
+    "chars": 5989
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce",
     "status": 200,
     "robots_ok": true,
-    "chars": 24036
+    "chars": 30387
    }
   ],
   "corroboration": {
@@ -1745,7 +1744,7 @@
     "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
     "status": 200,
     "robots_ok": true,
-    "chars": 44311
+    "chars": 44343
    }
   ],
   "corroboration": {
@@ -1896,7 +1895,7 @@
     "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid.md",
     "status": 200,
     "robots_ok": true,
-    "chars": 4124
+    "chars": 4238
    }
   ],
   "corroboration": {
@@ -1935,7 +1934,7 @@
     "status": 200,
     "robots_ok": true,
     "chars": 5,
-    "browser_chars": 131044
+    "browser_chars": 132798
    }
   ],
   "corroboration": {
@@ -1972,7 +1971,7 @@
     "url": "https://developer-docs.amazon.com/sp-api",
     "status": 200,
     "robots_ok": true,
-    "chars": 6134
+    "chars": 6032
    }
   ],
   "corroboration": {
@@ -2007,9 +2006,9 @@
   "links": [
    {
     "url": "https://fanbasis.com",
-    "status": 200,
-    "robots_ok": true,
-    "chars": 6573
+    "status": null,
+    "robots_ok": false,
+    "chars": 0
    }
   ],
   "corroboration": {
@@ -2047,7 +2046,7 @@
     "url": "https://docs.dataforseo.com/v3/auth/",
     "status": 200,
     "robots_ok": true,
-    "chars": 13391
+    "chars": 13394
    },
    {
     "url": "https://github.com/dataforseo/mcp-server-typescript",
@@ -2166,7 +2165,7 @@
     "url": "https://docs.mrscraper.com/",
     "status": 200,
     "robots_ok": true,
-    "chars": 5730
+    "chars": 6008
    }
   ],
   "corroboration": {
@@ -2205,7 +2204,7 @@
     "url": "https://docs.apify.com",
     "status": 200,
     "robots_ok": true,
-    "chars": 3989
+    "chars": 3992
    }
   ],
   "corroboration": {
@@ -2391,7 +2390,7 @@
     "url": "https://www.clay.com/pricing",
     "status": 200,
     "robots_ok": true,
-    "chars": 27165
+    "chars": 27178
    }
   ],
   "corroboration": {
@@ -2468,13 +2467,13 @@
     "url": "https://vercel.com/docs/rest-api",
     "status": 200,
     "robots_ok": true,
-    "chars": 74102
+    "chars": 74455
    },
    {
     "url": "https://vercel.com/docs/mcp/vercel-mcp",
     "status": 200,
     "robots_ok": true,
-    "chars": 17296
+    "chars": 15349
    }
   ],
   "corroboration": {
@@ -2552,7 +2551,7 @@
     "url": "https://developers.cloudflare.com/api",
     "status": 200,
     "robots_ok": true,
-    "chars": 408085
+    "chars": 409455
    }
   ],
   "corroboration": {
@@ -2591,7 +2590,7 @@
     "url": "https://supabase.com/docs",
     "status": 200,
     "robots_ok": true,
-    "chars": 5175
+    "chars": 5354
    }
   ],
   "corroboration": {
@@ -2677,13 +2676,13 @@
     "url": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
     "status": 200,
     "robots_ok": true,
-    "chars": 15333
+    "chars": 16565
    },
    {
     "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
     "status": 200,
     "robots_ok": true,
-    "chars": 68264
+    "chars": 68241
    }
   ],
   "corroboration": {
@@ -2723,13 +2722,13 @@
     "url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
     "status": 200,
     "robots_ok": true,
-    "chars": 14180
+    "chars": 14183
    },
    {
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb",
     "status": 200,
     "robots_ok": true,
-    "chars": 561587
+    "chars": 613966
    }
   ],
   "corroboration": {
@@ -2767,7 +2766,7 @@
     "url": "https://docs.datadoghq.com/api",
     "status": 200,
     "robots_ok": true,
-    "chars": 17477
+    "chars": 17527
    }
   ],
   "corroboration": {
@@ -2893,7 +2892,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=airtable",
     "status": 200,
     "robots_ok": true,
-    "chars": 31467
+    "chars": 33478
    }
   ],
   "corroboration": {
@@ -2972,7 +2971,7 @@
     "status": 200,
     "robots_ok": true,
     "chars": 393,
-    "browser_chars": 1337
+    "browser_chars": 1999
    }
   ],
   "corroboration": {
@@ -3177,7 +3176,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=smartsheet",
     "status": 200,
     "robots_ok": true,
-    "chars": 28679
+    "chars": 31719
    }
   ],
   "corroboration": {
@@ -3345,7 +3344,7 @@
     "status": 202,
     "robots_ok": true,
     "chars": 0,
-    "browser_chars": 33920
+    "browser_chars": 31756
    }
   ],
   "corroboration": {
@@ -3642,7 +3641,7 @@
     "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
     "status": 200,
     "robots_ok": true,
-    "chars": 15602
+    "chars": 15614
    }
   ],
   "corroboration": {
@@ -3680,7 +3679,7 @@
     "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
     "status": 200,
     "robots_ok": true,
-    "chars": 18506
+    "chars": 18520
    },
    {
     "url": "https://mcpservers.org/remote-mcp-servers/otter-ai",
@@ -3733,7 +3732,7 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fathom",
     "status": 200,
     "robots_ok": true,
-    "chars": 31043
+    "chars": 31356
    }
   ],
   "corroboration": {
@@ -3808,7 +3807,7 @@
     "url": "https://docs.reducto.ai/",
     "status": 200,
     "robots_ok": true,
-    "chars": 3009
+    "chars": 2902
    }
   ],
   "corroboration": {
@@ -3846,13 +3845,13 @@
     "url": "https://docs.devin.ai/api-reference/overview",
     "status": 200,
     "robots_ok": true,
-    "chars": 6287
+    "chars": 6400
    },
    {
     "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
     "status": 200,
     "robots_ok": true,
-    "chars": 10905
+    "chars": 10932
    }
   ],
   "corroboration": {
@@ -3892,7 +3891,7 @@
     "url": "https://higgsfield.ai/cli",
     "status": 200,
     "robots_ok": true,
-    "chars": 8748
+    "chars": 8819
    }
   ],
   "corroboration": {

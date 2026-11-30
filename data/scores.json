@@ -1123,13 +1123,13 @@
  },
  "sweep": {
   "meta": {
-   "generated": "2026-11-23T12:16:29Z",
+   "generated": "2026-11-30T13:36:28Z",
    "runner": "github-actions",
-   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/45172072741",
+   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/46429731562",
    "browser_rendered": 5
   },
-  "links_total": 132,
-  "links_ok": 131,
+  "links_total": 131,
+  "links_ok": 130,
   "broken": [
    {
     "id": 90,
@@ -1138,7 +1138,13 @@
     "status": 403
    }
   ],
-  "robots_blocked": [],
+  "robots_blocked": [
+   {
+    "id": 50,
+    "app": "fanbasis",
+    "url": "https://fanbasis.com"
+   }
+  ],
   "browser_read": [
    {
     "id": 24,
@@ -1150,7 +1156,7 @@
     "id": 48,
     "app": "Gumroad",
     "url": "https://gumroad.com/api",
-    "chars": 131044
+    "chars": 132798
    },
    {
     "id": 72,
@@ -1162,13 +1168,13 @@
     "id": 74,
     "app": "Jira",
     "url": "https://developer.atlassian.com",
-    "chars": 1337
+    "chars": 1999
    },
    {
     "id": 83,
     "app": "Binance",
     "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
-    "chars": 33920
+    "chars": 31756
    }
   ],
   "catalog": [
