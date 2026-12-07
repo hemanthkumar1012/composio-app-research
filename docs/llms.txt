@@ -1,7 +1,7 @@
-# Toolkit Readiness Atlas: 100 apps (2026-11-30)
+# Toolkit Readiness Atlas: 100 apps (2026-12-07)
 
 ## Findings
-- 19/100 are not yet Composio toolkits, and only 5 of them can be built today. Checked live against composio.dev/toolkits: 81 of 100 already exist. Of the 19 gaps, 5 are build-now (LiveAgent, Vonage, systeme.io, SE Ranking, Reducto), 5 buildable with caveats, 8 need outreach and 1 is a CLI wrap. The remaining work is mostly partnerships, not engineering.
+- 17/100 are not yet Composio toolkits, and only 4 of them can be built today. Checked live against composio.dev/toolkits: 83 of 100 already exist. Of the 17 gaps, 4 are build-now (LiveAgent, Vonage, systeme.io, Reducto), 4 buildable with caveats, 8 need outreach and 1 is a CLI wrap. The remaining work is mostly partnerships, not engineering.
 - 70/100 are self-serve. 48 give free credentials (free plan, dev account, sandbox or open source) and 22 a trial or credits. 58 can be built today with no human gate.
 - 74 vs 65 apps take a static key or Basic auth vs OAuth2. 44 offer both, 30 are key-only and 21 OAuth-only. A toolkit factory needs both schemes first-class; key-only apps are the fastest builds.
 - 20/20 Developer and Productivity apps are ready; Finance is the hard category. Finance has 1 ready app and 5 needing outreach (customer-only spend platforms, enterprise data, merchant gateways). Marketing and Ecommerce are mostly buildable with caveats.

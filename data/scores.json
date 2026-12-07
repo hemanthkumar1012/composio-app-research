@@ -1123,9 +1123,9 @@
  },
  "sweep": {
   "meta": {
-   "generated": "2026-11-30T13:36:28Z",
+   "generated": "2026-12-07T13:19:45Z",
    "runner": "github-actions",
-   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/46429731562",
+   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/47828999031",
    "browser_rendered": 5
   },
   "links_total": 131,
@@ -1156,7 +1156,7 @@
     "id": 48,
     "app": "Gumroad",
     "url": "https://gumroad.com/api",
-    "chars": 132798
+    "chars": 132782
    },
    {
     "id": 72,
@@ -1168,13 +1168,13 @@
     "id": 74,
     "app": "Jira",
     "url": "https://developer.atlassian.com",
-    "chars": 1999
+    "chars": 1337
    },
    {
     "id": 83,
     "app": "Binance",
     "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
-    "chars": 31756
+    "chars": 31759
    }
   ],
   "catalog": [
@@ -1401,6 +1401,12 @@
     "kind": "toolkit"
    },
    {
+    "id": 46,
+    "app": "Squarespace",
+    "slug": "squarespace",
+    "kind": "toolkit"
+   },
+   {
     "id": 48,
     "app": "Gumroad",
     "slug": "gumroad",
@@ -1410,6 +1416,12 @@
     "id": 51,
     "app": "DataForSEO",
     "slug": "dataforseo",
+    "kind": "toolkit"
+   },
+   {
+    "id": 52,
+    "app": "SE Ranking",
+    "slug": "se_ranking",
     "kind": "toolkit"
    },
    {
@@ -1704,7 +1716,8 @@
      "io.github.neo4j-contrib/mcp-neo4j-cypher",
      "io.github.neo4j-contrib/mcp-neo4j-data-modeling",
      "io.github.neo4j-contrib/mcp-neo4j-memory",
-     "io.github.neo4j-labs/neo4j-mcp-canary"
+     "io.github.neo4j-labs/neo4j-mcp-canary",
+     "io.github.neo4j/mcp"
     ]
    },
    {
@@ -1740,7 +1753,7 @@
    }
   ],
   "corr_claims": 148,
-  "corr_hits": 106,
+  "corr_hits": 105,
   "uncorroborated": [
    {
     "id": 4,
@@ -1760,6 +1773,11 @@
    {
     "id": 7,
     "app": "Zoho CRM",
+    "auth": "OAuth2"
+   },
+   {
+    "id": 11,
+    "app": "Zendesk",
     "auth": "OAuth2"
    },
    {
