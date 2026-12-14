@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "author": "V. Hemanth Kumar",
   "repo": "https://github.com/hemanthkumar1012/composio-app-research"
  },
@@ -105,13 +105,13 @@
      "url": "https://developers.hubspot.com/docs/api/overview",
      "status": 200,
      "robots_ok": true,
-     "chars": 2806
+     "chars": 2808
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=hubspot",
      "status": 200,
      "robots_ok": true,
-     "chars": 30310
+     "chars": 31124
     }
    ],
    "corroboration": {
@@ -240,7 +240,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=attio",
      "status": 200,
      "robots_ok": true,
-     "chars": 27326
+     "chars": 26759
     }
    ],
    "corroboration": {
@@ -294,7 +294,7 @@
      "url": "https://docs.twenty.com/developers/introduction",
      "status": 200,
      "robots_ok": true,
-     "chars": 3058
+     "chars": 3078
     }
    ],
    "corroboration": {
@@ -691,7 +691,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35929
+     "chars": 35468
     }
    ],
    "corroboration": {
@@ -750,7 +750,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=intercom",
      "status": 200,
      "robots_ok": true,
-     "chars": 12614
+     "chars": 13400
     }
    ],
    "corroboration": {
@@ -820,7 +820,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35343
+     "chars": 35918
     }
    ],
    "corroboration": {
@@ -887,7 +887,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=front",
      "status": 200,
      "robots_ok": true,
-     "chars": 33217
+     "chars": 34032
     }
    ],
    "corroboration": {
@@ -1044,13 +1044,13 @@
      "url": "https://www.plain.com/docs/graphql/introduction.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 2611
+     "chars": 3315
     },
     {
      "url": "https://www.plain.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 8779
+     "chars": 17943
     }
    ],
    "corroboration": {
@@ -1274,7 +1274,7 @@
      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
      "status": 200,
      "robots_ok": true,
-     "chars": 20924
+     "chars": 21293
     }
    ],
    "corroboration": {
@@ -1334,7 +1334,7 @@
      "url": "https://www.twilio.com/docs/ai/mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 7952
+     "chars": 8012
     }
    ],
    "corroboration": {
@@ -1576,7 +1576,7 @@
      "url": "https://docs.discord.com/developers/reference",
      "status": 200,
      "robots_ok": true,
-     "chars": 24212
+     "chars": 24370
     }
    ],
    "corroboration": {
@@ -1688,7 +1688,7 @@
      "url": "https://developers.facebook.com/docs/whatsapp",
      "status": 200,
      "robots_ok": true,
-     "chars": 12939
+     "chars": 13000
     }
    ],
    "corroboration": {
@@ -1741,13 +1741,13 @@
      "url": "https://developers.aircall.io/api-references",
      "status": 200,
      "robots_ok": true,
-     "chars": 509847
+     "chars": 511557
     },
     {
      "url": "https://aircall.io/pricing/",
      "status": 200,
      "robots_ok": true,
-     "chars": 17973
+     "chars": 17308
     }
    ],
    "corroboration": {
@@ -1812,13 +1812,13 @@
      "url": "https://developer.vonage.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 8731
+     "chars": 9147
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage",
      "status": 200,
      "robots_ok": true,
-     "chars": 1926
+     "chars": 3351
     }
    ],
    "corroboration": {
@@ -1883,7 +1883,7 @@
      "url": "https://developers.google.com/google-ads/api/docs/start",
      "status": 200,
      "robots_ok": true,
-     "chars": 12523
+     "chars": 12783
     }
    ],
    "corroboration": {
@@ -1936,7 +1936,7 @@
      "url": "https://developers.facebook.com/docs/marketing-apis",
      "status": 200,
      "robots_ok": true,
-     "chars": 26535
+     "chars": 26570
     }
    ],
    "corroboration": {
@@ -2126,7 +2126,7 @@
      "url": "https://mailchimp.com/developer/",
      "status": 200,
      "robots_ok": true,
-     "chars": 3194
+     "chars": 3208
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mailchimp",
@@ -2342,7 +2342,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pinterest",
      "status": 200,
      "robots_ok": true,
-     "chars": 33028
+     "chars": 34610
     }
    ],
    "corroboration": {
@@ -2393,7 +2393,7 @@
      "url": "https://developers.facebook.com/docs/threads/get-started",
      "status": 200,
      "robots_ok": true,
-     "chars": 6765
+     "chars": 6914
     }
    ],
    "corroboration": {
@@ -2504,7 +2504,7 @@
      "url": "https://shopify.dev/docs/api/admin-graphql",
      "status": 200,
      "robots_ok": true,
-     "chars": 18446
+     "chars": 18556
     }
    ],
    "corroboration": {
@@ -2565,7 +2565,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce",
      "status": 200,
      "robots_ok": true,
-     "chars": 33124
+     "chars": 32470
     }
    ],
    "corroboration": {
@@ -2619,7 +2619,7 @@
      "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
      "status": 200,
      "robots_ok": true,
-     "chars": 48624
+     "chars": 38307
     }
    ],
    "corroboration": {
@@ -2918,7 +2918,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 5,
-     "browser_chars": 132782
+     "browser_chars": 135541
     }
    ],
    "corroboration": {
@@ -3087,7 +3087,7 @@
      "url": "https://github.com/dataforseo/mcp-server-typescript",
      "status": 200,
      "robots_ok": true,
-     "chars": 13572
+     "chars": 13811
     }
    ],
    "corroboration": {
@@ -3148,7 +3148,7 @@
      "url": "https://seranking.com/api.html",
      "status": 200,
      "robots_ok": true,
-     "chars": 21972
+     "chars": 22101
     }
    ],
    "corroboration": {
@@ -3409,7 +3409,7 @@
      "url": "https://firecrawl.dev",
      "status": 200,
      "robots_ok": true,
-     "chars": 25344
+     "chars": 25728
     }
    ],
    "corroboration": {
@@ -3460,7 +3460,7 @@
      "url": "https://brightdata.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 13249
+     "chars": 13251
     }
    ],
    "corroboration": {
@@ -3607,15 +3607,13 @@
     "url": "https://composio.dev/toolkits/clay",
     "kind": "toolkit"
    },
-   "registry_vendor": [
-    "site.clay/clay"
-   ],
+   "registry_vendor": [],
    "links": [
     {
      "url": "https://www.clay.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 27318
+     "chars": 24907
     }
    ],
    "corroboration": {
@@ -3773,13 +3771,13 @@
      "url": "https://vercel.com/docs/rest-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 74698
+     "chars": 77297
     },
     {
      "url": "https://vercel.com/docs/mcp/vercel-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 23986
+     "chars": 24152
     }
    ],
    "corroboration": {
@@ -3841,7 +3839,7 @@
      "url": "https://docs.netlify.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 32883
+     "chars": 32902
     }
    ],
    "corroboration": {
@@ -3897,11 +3895,11 @@
      "url": "https://developers.cloudflare.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 411864
+     "chars": 18799
     }
    ],
    "corroboration": {
-    "API key": true
+    "API key": false
    },
    "pass1": {
     "auth": "API key",
@@ -3950,7 +3948,7 @@
      "url": "https://supabase.com/docs",
      "status": 200,
      "robots_ok": true,
-     "chars": 5354
+     "chars": 5599
     }
    ],
    "corroboration": {
@@ -4010,7 +4008,7 @@
      "url": "https://neo4j.com/docs/",
      "status": 200,
      "robots_ok": true,
-     "chars": 5714
+     "chars": 5769
     }
    ],
    "corroboration": {
@@ -4065,13 +4063,13 @@
      "url": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
      "status": 200,
      "robots_ok": true,
-     "chars": 16565
+     "chars": 16595
     },
     {
      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 68241
+     "chars": 69023
     }
    ],
    "corroboration": {
@@ -4141,7 +4139,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb",
      "status": 200,
      "robots_ok": true,
-     "chars": 614776
+     "chars": 664058
     }
    ],
    "corroboration": {
@@ -4203,7 +4201,7 @@
      "url": "https://docs.datadoghq.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 17555
+     "chars": 17840
     }
    ],
    "corroboration": {
@@ -4257,7 +4255,7 @@
      "url": "https://docs.sentry.io/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 2112
+     "chars": 2135
     }
    ],
    "corroboration": {
@@ -4313,7 +4311,7 @@
      "url": "https://developers.notion.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 7580
+     "chars": 7594
     }
    ],
    "corroboration": {
@@ -4503,7 +4501,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 393,
-     "browser_chars": 1337
+     "browser_chars": 1358
     }
    ],
    "corroboration": {
@@ -4742,7 +4740,7 @@
      "url": "https://coda.io/developers/apis/v1",
      "status": 200,
      "robots_ok": true,
-     "chars": 143231
+     "chars": 151133
     }
    ],
    "corroboration": {
@@ -4922,7 +4920,7 @@
      "url": "https://docs.stripe.com/mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 14833
+     "chars": 14679
     }
    ],
    "corroboration": {
@@ -5044,7 +5042,7 @@
      "status": 202,
      "robots_ok": true,
      "chars": 0,
-     "browser_chars": 31759
+     "browser_chars": 31760
     }
    ],
    "corroboration": {
@@ -5351,7 +5349,7 @@
      "url": "https://developer.brex.com/docs/authentication/",
      "status": 200,
      "robots_ok": true,
-     "chars": 2731
+     "chars": 2737
     }
    ],
    "corroboration": {
@@ -5403,7 +5401,7 @@
      "url": "https://docs.ramp.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 914
+     "chars": 748
     }
    ],
    "corroboration": {
@@ -5580,7 +5578,7 @@
      "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 18520
+     "chars": 18231
     },
     {
      "url": "https://mcpservers.org/remote-mcp-servers/otter-ai",
@@ -5741,7 +5739,7 @@
      "url": "https://consensus.app/home/api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 18093
+     "chars": 18240
     }
    ],
    "corroboration": {
@@ -5813,7 +5811,7 @@
      "url": "https://docs.reducto.ai/",
      "status": 200,
      "robots_ok": true,
-     "chars": 2930
+     "chars": 2952
     }
    ],
    "corroboration": {
@@ -5946,7 +5944,7 @@
      "url": "https://higgsfield.ai/cli",
      "status": 200,
      "robots_ok": true,
-     "chars": 7728
+     "chars": 7774
     }
    ],
    "corroboration": {
@@ -6035,7 +6033,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mermaid",
      "status": 200,
      "robots_ok": true,
-     "chars": 20470
+     "chars": 27423
     }
    ],
    "corroboration": {},
@@ -6104,7 +6102,7 @@
      "url": "https://transcriptapi.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 14722
+     "chars": 15115
     }
    ],
    "corroboration": {
@@ -7282,9 +7280,9 @@
   "fetched_rows": 66,
   "sweep": {
    "meta": {
-    "generated": "2026-12-07T13:19:45Z",
+    "generated": "2026-12-14T19:09:48Z",
     "runner": "github-actions",
-    "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/47828999031",
+    "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/49368578500",
     "browser_rendered": 5
    },
    "links_total": 131,
@@ -7315,7 +7313,7 @@
      "id": 48,
      "app": "Gumroad",
      "url": "https://gumroad.com/api",
-     "chars": 132782
+     "chars": 135541
     },
     {
      "id": 72,
@@ -7327,13 +7325,13 @@
      "id": 74,
      "app": "Jira",
      "url": "https://developer.atlassian.com",
-     "chars": 1337
+     "chars": 1358
     },
     {
      "id": 83,
      "app": "Binance",
      "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
-     "chars": 31759
+     "chars": 31760
     }
    ],
    "catalog": [
@@ -7912,7 +7910,7 @@
     }
    ],
    "corr_claims": 148,
-   "corr_hits": 105,
+   "corr_hits": 104,
    "uncorroborated": [
     {
      "id": 4,
@@ -8043,6 +8041,11 @@
      "id": 61,
      "app": "GitHub",
      "auth": "Other"
+    },
+    {
+     "id": 64,
+     "app": "Cloudflare",
+     "auth": "API key"
     },
     {
      "id": 66,
