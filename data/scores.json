@@ -1123,9 +1123,9 @@
  },
  "sweep": {
   "meta": {
-   "generated": "2026-12-14T19:09:48Z",
+   "generated": "2026-12-21T10:31:34Z",
    "runner": "github-actions",
-   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/49368578500",
+   "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/50780615024",
    "browser_rendered": 5
   },
   "links_total": 131,
@@ -1156,7 +1156,7 @@
     "id": 48,
     "app": "Gumroad",
     "url": "https://gumroad.com/api",
-    "chars": 135541
+    "chars": 135979
    },
    {
     "id": 72,
@@ -1168,13 +1168,13 @@
     "id": 74,
     "app": "Jira",
     "url": "https://developer.atlassian.com",
-    "chars": 1358
+    "chars": 1337
    },
    {
     "id": 83,
     "app": "Binance",
     "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
-    "chars": 31760
+    "chars": 31581
    }
   ],
   "catalog": [
@@ -1753,7 +1753,7 @@
    }
   ],
   "corr_claims": 148,
-  "corr_hits": 104,
+  "corr_hits": 105,
   "uncorroborated": [
    {
     "id": 4,
@@ -1773,11 +1773,6 @@
    {
     "id": 7,
     "app": "Zoho CRM",
-    "auth": "OAuth2"
-   },
-   {
-    "id": 11,
-    "app": "Zendesk",
     "auth": "OAuth2"
    },
    {

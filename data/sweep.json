@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-14T19:09:48Z",
+  "generated": "2026-12-21T10:31:34Z",
   "runner": "github-actions",
-  "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/49368578500",
+  "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/50780615024",
   "browser_rendered": 5
  },
  "apps": {
@@ -38,8 +38,7 @@
      "io.github.WYRE-AI/salesforce-mcp",
      "io.github.ZLeventer/salesforce-marketing-mcp",
      "io.github.aaronsb/salesforce-cloud",
-     "io.github.mindstone/mcp-server-salesforce",
-     "io.github.pipeworx-io/salesforce"
+     "io.github.mindstone/mcp-server-salesforce"
     ]
    },
    "catalog": {
@@ -122,7 +121,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pipedrive",
      "status": 200,
      "robots_ok": true,
-     "chars": 45011
+     "chars": 47003
     }
    ],
    "registry": {
@@ -130,6 +129,7 @@
     "vendor_entries": [],
     "other_entries": [
      "ai.sprites/pipedrive",
+     "app.universalmcp/pipedrive",
      "io.github.Servosity/pipedrive-mcp",
      "io.github.ckalima/pipedrive-mcp-server",
      "io.github.mmedum/pipedrive-mcp",
@@ -153,7 +153,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 48648
+   "evidence_chars": 50640
   },
   "4": {
    "id": 4,
@@ -181,8 +181,7 @@
      "ai.smithery/kesslerio-attio-mcp-server-beta",
      "ai.sprites/attio",
      "dev.wirecat/attio-cli",
-     "io.github.kesslerio/attio-mcp-server",
-     "io.usefulapi/attio"
+     "io.github.kesslerio/attio-mcp-server"
     ]
    },
    "catalog": {
@@ -319,7 +318,7 @@
      "url": "https://www.close.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 21862
+     "chars": 22215
     }
    ],
    "registry": {
@@ -330,6 +329,7 @@
     ],
     "other_entries": [
      "ai.salescloser/salescloser",
+     "app.apick/biz-search-closed",
      "com.aidatacloser/site",
      "com.atlasclose/demo",
      "com.closedmcp/closedmcp",
@@ -338,9 +338,11 @@
      "com.closerchauffeur/docs",
      "com.closercommissioncalculator/site",
      "com.disclosedby/record",
+     "com.disclosedcapitol/mcp",
      "com.disclosedlabs/disclosed-labs",
      "com.fullseam/close",
      "com.getcloseknit/close-knit",
+     "com.getcloseoutdesk/closeout-desk",
      "com.greenercloset/greener-closet",
      "com.joinkingdomcloseracademy/guide",
      "com.modevc/chart-open-source-vs-closed-ai-models-gap",
@@ -372,7 +374,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 24861
+   "evidence_chars": 25214
   },
   "9": {
    "id": 9,
@@ -468,13 +470,14 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35468
+     "chars": 35480
     }
    ],
    "registry": {
     "query": "Zendesk",
     "vendor_entries": [],
     "other_entries": [
+     "app.universalmcp/zendesk",
      "com.clonepartner/zendesk-migration",
      "com.swifteq/zendesk-mcp-server",
      "dev.cotlet/zendesk",
@@ -494,10 +497,10 @@
     ]
    },
    "corroboration": {
-    "OAuth2": false,
+    "OAuth2": true,
     "Basic": false
    },
-   "evidence_chars": 38753
+   "evidence_chars": 38765
   },
   "12": {
    "id": 12,
@@ -552,13 +555,13 @@
      "url": "https://developers.freshdesk.com/api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 620836
+     "chars": 623088
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35918
+     "chars": 37068
     }
    ],
    "registry": {
@@ -587,7 +590,7 @@
    "corroboration": {
     "Basic": true
    },
-   "evidence_chars": 656755
+   "evidence_chars": 660157
   },
   "14": {
    "id": 14,
@@ -597,7 +600,7 @@
      "url": "https://dev.frontapp.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 10464
+     "chars": 10470
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=front",
@@ -629,10 +632,7 @@
      "com.a2awire/data-hacker-news-front-page-tech-news",
      "com.aifrontdeskhelper/home-services",
      "com.amfionhq/front-desk-setup",
-     "com.clonepartner/front-migration",
-     "com.creatureracing/storefront",
-     "com.decisionfyi/frontdoor",
-     "com.dianarafael/storefront"
+     "com.bodyguardhealthsystems/front-desk-check"
     ]
    },
    "catalog": {
@@ -650,7 +650,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 44497
+   "evidence_chars": 44503
   },
   "15": {
    "id": 15,
@@ -660,7 +660,7 @@
      "url": "https://docs.usepylon.com/pylon-docs/developer/api.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 3400
+     "chars": 3725
     }
    ],
    "registry": {
@@ -690,7 +690,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 3400
+   "evidence_chars": 3725
   },
   "16": {
    "id": 16,
@@ -700,7 +700,7 @@
      "url": "https://www.liveagent.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 18573
+     "chars": 18538
     }
    ],
    "registry": {
@@ -726,7 +726,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 18573
+   "evidence_chars": 18538
   },
   "17": {
    "id": 17,
@@ -742,7 +742,7 @@
      "url": "https://www.plain.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 17943
+     "chars": 18101
     }
    ],
    "registry": {
@@ -773,10 +773,7 @@
      "com.plainkitbin/pharma-and-research-data",
      "com.plainkitbin/public-data-actors",
      "com.plainlimits/housing-limits",
-     "com.plainquant/plainquant",
-     "com.plainradar/news",
-     "com.plainrecordlabs/cancelled-us-trademarks",
-     "com.plainrecordlabs/company-jobs-feed"
+     "com.plainquant/plainquant"
     ]
    },
    "catalog": {
@@ -793,7 +790,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 21259
+   "evidence_chars": 21417
   },
   "18": {
    "id": 18,
@@ -835,7 +832,7 @@
      "url": "https://developers.gorgias.com/docs/authentication",
      "status": 200,
      "robots_ok": true,
-     "chars": 4309
+     "chars": 4307
     }
    ],
    "registry": {
@@ -862,7 +859,7 @@
     "Basic": true,
     "OAuth2": true
    },
-   "evidence_chars": 4309
+   "evidence_chars": 4307
   },
   "20": {
    "id": 20,
@@ -910,7 +907,7 @@
      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
      "status": 200,
      "robots_ok": true,
-     "chars": 21293
+     "chars": 21553
     }
    ],
    "registry": {
@@ -948,7 +945,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 21293
+   "evidence_chars": 21553
   },
   "22": {
    "id": 22,
@@ -958,7 +955,7 @@
      "url": "https://www.twilio.com/docs/usage/requests-to-twilio",
      "status": 200,
      "robots_ok": true,
-     "chars": 19619
+     "chars": 19642
     },
     {
      "url": "https://www.twilio.com/docs/ai/mcp",
@@ -993,7 +990,7 @@
    "corroboration": {
     "Basic": true
    },
-   "evidence_chars": 27632
+   "evidence_chars": 27655
   },
   "23": {
    "id": 23,
@@ -1003,7 +1000,7 @@
      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
      "status": 200,
      "robots_ok": true,
-     "chars": 13113
+     "chars": 14175
     }
    ],
    "registry": {
@@ -1025,7 +1022,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 13113
+   "evidence_chars": 14175
   },
   "24": {
    "id": 24,
@@ -1046,11 +1043,13 @@
      "ai.claritysearch/clark",
      "ai.meetlark/mcp-server",
      "app.baylark/baylark",
+     "app.scholarkit/scholarkit",
      "art.pixelark/pixelark",
      "com.cuelark/data",
      "com.cuelark/tools",
      "com.larkella/larkella",
      "com.larkforth.mcp/apprenticeships",
+     "com.polylark/translate",
      "com.skedlark/skedlark",
      "com.splark/splark",
      "com.status-lark/status-lark",
@@ -1155,8 +1154,7 @@
      "dev.1social/discord",
      "dev.cotlet/discord",
      "games.voidbox/discord",
-     "io.disdex/discord-servers",
-     "io.github.DasRed/discord-mcp"
+     "io.disdex/discord-servers"
     ]
    },
    "catalog": {
@@ -1195,6 +1193,7 @@
      "ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp",
      "ai.awraiter/telegram",
      "app.datatoll/telegram-public-channel",
+     "app.qusou/telegram-search",
      "ch.visin.mcp/telegram",
      "co.civai.nova/telegram-agent",
      "com.entergram/telegram-mcp",
@@ -1203,10 +1202,13 @@
      "com.limzo/telegram-group-stats",
      "com.mambabuilt/mcp-telegram-channel-messages",
      "com.sendseven/whatsapp-instagram-telegram-sms-messenger-email",
+     "com.telefindr/telegram-search",
      "com.telegramtometatrader/ttmt",
      "com.teleminute/telegram-bots",
      "dev.1social/telegram",
+     "dev.messengeragent/telegram",
      "dev.workers.pomlabs.pom-data-api/telegram-channel-scraper",
+     "io.github.AirVetra/telegram-reader",
      "io.github.AndreySukhanov/summarix-telegram",
      "io.github.AnshumanAtrey/telegram-channel-scraper"
     ]
@@ -1235,7 +1237,7 @@
      "url": "https://developers.facebook.com/docs/whatsapp",
      "status": 200,
      "robots_ok": true,
-     "chars": 13000
+     "chars": 13067
     }
    ],
    "registry": {
@@ -1258,7 +1260,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 13000
+   "evidence_chars": 13067
   },
   "29": {
    "id": 29,
@@ -1281,6 +1283,7 @@
     "query": "Aircall",
     "vendor_entries": [],
     "other_entries": [
+     "com.asifrana/aircall-actions",
      "dev.cotlet/aircall",
      "io.usefulapi/aircall"
     ]
@@ -1310,7 +1313,7 @@
      "url": "https://developer.vonage.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 9147
+     "chars": 8375
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage",
@@ -1345,7 +1348,7 @@
     "Basic": false,
     "Other": true
    },
-   "evidence_chars": 12499
+   "evidence_chars": 11727
   },
   "31": {
    "id": 31,
@@ -1355,7 +1358,7 @@
      "url": "https://developers.google.com/google-ads/api/docs/start",
      "status": 200,
      "robots_ok": true,
-     "chars": 12783
+     "chars": 12556
     }
    ],
    "registry": {
@@ -1377,7 +1380,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 12783
+   "evidence_chars": 12556
   },
   "32": {
    "id": 32,
@@ -1387,7 +1390,7 @@
      "url": "https://developers.facebook.com/docs/marketing-apis",
      "status": 200,
      "robots_ok": true,
-     "chars": 26570
+     "chars": 26592
     }
    ],
    "registry": {
@@ -1409,7 +1412,7 @@
    "corroboration": {
     "OAuth2": false
    },
-   "evidence_chars": 26570
+   "evidence_chars": 26592
   },
   "33": {
    "id": 33,
@@ -1425,7 +1428,7 @@
      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers",
      "status": 200,
      "robots_ok": true,
-     "chars": 4353
+     "chars": 4411
     }
    ],
    "registry": {
@@ -1447,7 +1450,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 7029
+   "evidence_chars": 7087
   },
   "34": {
    "id": 34,
@@ -1552,7 +1555,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=klaviyo",
      "status": 200,
      "robots_ok": true,
-     "chars": 14463
+     "chars": 15434
     }
    ],
    "registry": {
@@ -1561,6 +1564,7 @@
     "other_entries": [
      "com.insightfulpipe/klaviyo",
      "com.mcparmory/klaviyo",
+     "dev.gmv/email-lifecycle-klaviyo-mcp",
      "io.github.mrfentmen/klaviyo-mcp",
      "io.github.pipeworx-io/klaviyo",
      "io.scalably/klaviyo-mcp",
@@ -1582,7 +1586,7 @@
     "API key": true,
     "OAuth2": false
    },
-   "evidence_chars": 18532
+   "evidence_chars": 19503
   },
   "37": {
    "id": 37,
@@ -1663,11 +1667,9 @@
      "dev.1social/pinterest",
      "io.github.adkit/pinterest-ads",
      "io.github.akhilrajesh213/pinterest-trends-scraper",
+     "io.github.benthepythondev00/pinterest-board-scraper",
      "io.github.cesteral/pinterest-mcp",
-     "io.github.mrfentmen/pinterest-mcp",
-     "io.github.nexuscortex-dev/pinterest-scraper",
-     "io.github.russol07/makebox-pinterest",
-     "io.github.saulius876-lgtm/pinterest"
+     "io.github.mrfentmen/pinterest-mcp"
     ]
    },
    "catalog": {
@@ -1703,18 +1705,19 @@
     "other_entries": [
      "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
      "ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp",
+     "app.dasteh/threads-scraper",
      "app.threads-mcp/threads",
+     "app.webthreads/webthreads",
      "com.breakreach/threads-mcp",
      "com.mambabuilt/mcp-threads-keyword-search",
      "com.mambabuilt/mcp-threads-profile-posts",
      "com.quarralabs/threads-scraper",
      "com.redthreadsec/redthread",
+     "com.socialrows/threads-scraper-mcp",
      "dev.1social/threads",
      "dev.workers.pomlabs.pom-data-api/threads-scraper",
      "io.github.ChrystianSchutz/threadshelf",
-     "io.github.Digital-Threads/token-pilot",
-     "io.github.abdulrahimiqbal/dreamthreads",
-     "io.github.benthepythondev00/threads-user-posts-history"
+     "io.github.Digital-Threads/token-pilot"
     ]
    },
    "catalog": {
@@ -1741,7 +1744,7 @@
      "url": "https://sendgrid.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 9607
+     "chars": 9478
     }
    ],
    "registry": {
@@ -1771,7 +1774,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 9607
+   "evidence_chars": 9478
   },
   "41": {
    "id": 41,
@@ -1797,6 +1800,8 @@
      "app.universalmcp/shopify",
      "com.a11ypatch.scan/shopify-store-intel",
      "com.b2bprofileapi/b2b-shopify-merchant-company-profile-mcp",
+     "com.bahatechsoftware.omni/shopify-supplier-catalog-csv-mapper",
+     "com.cheapaiapi.mcp/shopify-store-intelligence",
      "com.hasdata/shopify",
      "com.insightfulpipe/shopify",
      "com.mambabuilt/mcp-shopify-app-store-chrome-web-store-listings",
@@ -1804,13 +1809,15 @@
      "com.moltlinestudio/shopify",
      "com.oskivo/shopify",
      "com.plucklive/shopify-b2b-enrichment-x402",
+     "com.radarbg/shopify-app-store",
+     "com.radarbg/shopify-datev-accounting",
+     "com.radarbg/shopify-payout-reconciliation",
+     "com.radarbg/shopify-reconciliation",
+     "com.radarbg/shopify-store-intelligence",
      "com.ranovam/shopify-ebay-product-research",
      "com.rasareka/shopify",
      "com.shopdataapi/amazon-product-walmart-shopify-mcp",
-     "com.skaidigital/shopify-speed-check",
-     "dev.agentdiet/shopify-intel",
-     "dev.agentdiet/shopify-spy",
-     "dev.datasetworks/shopify-store-products"
+     "com.skaidigital/shopify-speed-check"
     ]
    },
    "catalog": {
@@ -1838,7 +1845,7 @@
      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 5866
+     "chars": 5870
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce",
@@ -1888,7 +1895,7 @@
     "Basic": false,
     "Other": false
    },
-   "evidence_chars": 38337
+   "evidence_chars": 38341
   },
   "43": {
    "id": 43,
@@ -1898,7 +1905,7 @@
      "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
      "status": 200,
      "robots_ok": true,
-     "chars": 38307
+     "chars": 38077
     }
    ],
    "registry": {
@@ -1925,7 +1932,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 38307
+   "evidence_chars": 38077
   },
   "44": {
    "id": 44,
@@ -1981,6 +1988,7 @@
     "vendor_entries": [],
     "other_entries": [
      "com.insightfulpipe/magento",
+     "io.github.DASTA-GmbH/magento-erechnung-mcp",
      "io.github.juan-cinto-infracommerce/magento-cloud",
      "io.github.jvondev/magento-scraper-mcp",
      "io.github.michalper/mcp-magento-audit",
@@ -2055,7 +2063,7 @@
      "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 4232
+     "chars": 4102
     }
    ],
    "registry": {
@@ -2082,7 +2090,7 @@
     "OAuth2": false,
     "API key": true
    },
-   "evidence_chars": 4232
+   "evidence_chars": 4102
   },
   "48": {
    "id": 48,
@@ -2093,7 +2101,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 5,
-     "browser_chars": 135541
+     "browser_chars": 135979
     }
    ],
    "registry": {
@@ -2118,7 +2126,7 @@
    "corroboration": {
     "OAuth2": true
    },
-   "evidence_chars": 135541
+   "evidence_chars": 135979
   },
   "49": {
    "id": 49,
@@ -2250,7 +2258,7 @@
      "url": "https://seranking.com/api.html",
      "status": 200,
      "robots_ok": true,
-     "chars": 22101
+     "chars": 22230
     }
    ],
    "registry": {
@@ -2276,7 +2284,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 22101
+   "evidence_chars": 22230
   },
   "53": {
    "id": 53,
@@ -2286,7 +2294,7 @@
      "url": "https://docs.ahrefs.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 3516
+     "chars": 4514
     }
    ],
    "registry": {
@@ -2314,7 +2322,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 3516
+   "evidence_chars": 4514
   },
   "54": {
    "id": 54,
@@ -2324,7 +2332,7 @@
      "url": "https://docs.mrscraper.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 6008
+     "chars": 6141
     }
    ],
    "registry": {
@@ -2348,7 +2356,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 6008
+   "evidence_chars": 6141
   },
   "55": {
    "id": 55,
@@ -2367,7 +2375,8 @@
      "com.apify/apify-mcp-server"
     ],
     "other_entries": [
-     "ai.xomia/xomiadata-apify-actors"
+     "ai.xomia/xomiadata-apify-actors",
+     "app.dasteh/apify-store-rank"
     ]
    },
    "catalog": {
@@ -2395,7 +2404,7 @@
      "url": "https://firecrawl.dev",
      "status": 200,
      "robots_ok": true,
-     "chars": 25728
+     "chars": 26076
     }
    ],
    "registry": {
@@ -2423,7 +2432,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 25728
+   "evidence_chars": 26076
   },
   "57": {
    "id": 57,
@@ -2433,7 +2442,7 @@
      "url": "https://brightdata.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 13251
+     "chars": 13225
     }
    ],
    "registry": {
@@ -2455,7 +2464,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 13251
+   "evidence_chars": 13225
   },
   "58": {
    "id": 58,
@@ -2465,13 +2474,14 @@
      "url": "https://github.com/sherlock-project/sherlock",
      "status": 200,
      "robots_ok": true,
-     "chars": 7044
+     "chars": 7384
     }
    ],
    "registry": {
     "query": "Sherlock",
     "vendor_entries": [],
     "other_entries": [
+     "ai.ultri/sherlock",
      "com.hostsherlock/mcp",
      "io.github.FGC-Shreyansh-Chachaundiya/codesherlock-mcp-server",
      "io.github.jcucci/dotnet-sherlock-mcp"
@@ -2491,7 +2501,7 @@
     ]
    },
    "corroboration": {},
-   "evidence_chars": 7044
+   "evidence_chars": 7384
   },
   "59": {
    "id": 59,
@@ -2501,7 +2511,7 @@
      "url": "https://www.waterfall.io/",
      "status": 200,
      "robots_ok": true,
-     "chars": 8410
+     "chars": 8336
     }
    ],
    "registry": {
@@ -2533,7 +2543,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 8410
+   "evidence_chars": 8336
   },
   "60": {
    "id": 60,
@@ -2543,7 +2553,7 @@
      "url": "https://www.clay.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 24907
+     "chars": 24888
     }
    ],
    "registry": {
@@ -2554,15 +2564,18 @@
      "app.magiclayers/magiclayers",
      "com.apiclay/apiclay",
      "com.mambabuilt/mcp-clay-to-instantly-smartlead-push",
+     "io.github.ClaymanTwinkle/app-store-intelligence",
+     "io.github.ClaymanTwinkle/apple-podcasts-monitor",
+     "io.github.ClaymanTwinkle/b2b-growth-signals",
+     "io.github.ClaymanTwinkle/github-trending-releases-monitor",
+     "io.github.ClaymanTwinkle/google-patents-monitor",
+     "io.github.ClaymanTwinkle/prediction-markets-tracker",
+     "io.github.ClaymanTwinkle/sec-edgar-filings-monitor",
+     "io.github.ClaymanTwinkle/tech-news-newsletters-monitor",
      "io.github.OuterSpacee/claykit",
      "io.github.albemarlestudio/clayre",
      "io.github.clay-swartz/pennyrail",
-     "io.github.claymore666/ccu-mcp",
-     "io.github.claymore666/debmatic-mcp",
-     "io.github.clayseal/clayseal",
-     "io.github.clayton/docdiffai",
-     "io.github.claytono/go-unifi-mcp",
-     "io.github.grayclayton/aetre-mcp"
+     "io.github.claymore666/ccu-mcp"
     ]
    },
    "catalog": {
@@ -2579,7 +2592,7 @@
    "corroboration": {
     "API key": true
    },
-   "evidence_chars": 24907
+   "evidence_chars": 24888
   },
   "61": {
    "id": 61,
@@ -2589,7 +2602,7 @@
      "url": "https://docs.github.com/rest",
      "status": 200,
      "robots_ok": true,
-     "chars": 5843
+     "chars": 5861
     }
    ],
    "registry": {
@@ -2611,12 +2624,15 @@
      "com.mambabuilt/mcp-github-organization-signal-scanner",
      "com.mambabuilt/mcp-github-repo-search",
      "com.mcparmory/github",
+     "com.mcpstamp.www/github-actions-oidc-hardening",
+     "com.mcpstamp.www/github-advisories-ghsa",
+     "com.mcpstamp.www/github-repo-health-metrics",
+     "com.mcpstamp.www/github-status-cloud-sla",
+     "com.radarbg/bulk-github-repo-intel",
+     "com.radarbg/github-trending-api",
      "com.robinsonaisystems/github",
      "com.thenextgennexus/github-mcp-server",
-     "com.usegithubthing/ugt",
-     "dev.agentdiet/github-audit",
-     "dev.octri/github",
-     "dev.reapx/github-repos"
+     "com.usegithubthing/ugt"
     ]
    },
    "catalog": {
@@ -2635,7 +2651,7 @@
     "API key": true,
     "Other": false
    },
-   "evidence_chars": 5843
+   "evidence_chars": 5861
   },
   "62": {
    "id": 62,
@@ -2645,13 +2661,13 @@
      "url": "https://vercel.com/docs/rest-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 77297
+     "chars": 82149
     },
     {
      "url": "https://vercel.com/docs/mcp/vercel-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 24152
+     "chars": 24211
     }
    ],
    "registry": {
@@ -2659,6 +2675,7 @@
     "vendor_entries": [],
     "other_entries": [
      "app.vercel.agent-permissions-index/agent-permissions-index",
+     "app.vercel.agent-reader/reader",
      "app.vercel.agent-shopping-tracker/feed",
      "app.vercel.agent-svg-registry/mcp",
      "app.vercel.agentready-rho/agentready",
@@ -2678,6 +2695,7 @@
      "app.vercel.clearpage-x402/clearpage",
      "app.vercel.clipship-rouge/clipship",
      "app.vercel.cloakcheck-wheat/cloakcheck",
+     "app.vercel.cmp-realty-chatgpt/cmp-realty",
      "app.vercel.codigo07/human-verification-peru",
      "app.vercel.control-your-tesla/control-your-tesla",
      "app.vercel.cutfile-preflight/cutfile-preflight",
@@ -2689,8 +2707,7 @@
      "app.vercel.filingcheck-bot/filingcheck",
      "app.vercel.flightsweeper-webmcp/public",
      "app.vercel.foldkit-data/parsers",
-     "app.vercel.fork-for-agents/fork",
-     "app.vercel.gouda-studios-agent-tools/gouda-studios-agent-tools"
+     "app.vercel.fork-for-agents/fork"
     ]
    },
    "catalog": {
@@ -2708,7 +2725,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 101450
+   "evidence_chars": 106361
   },
   "63": {
    "id": 63,
@@ -2729,22 +2746,20 @@
      "app.netlify.agent-kb-y83q/kb",
      "app.netlify.agent-rescue-desk/production-triage",
      "app.netlify.automatom-x402/web-data-toolkit",
+     "app.netlify.buyercheck/buyercheck",
      "app.netlify.chaincheck-api/chaincheck",
      "app.netlify.clify-dev/clify",
      "app.netlify.gleaming-cassata-d41682/lion-mcp",
      "app.netlify.illustrious-piroshki-315e5a/muse-x402-data-tools",
      "app.netlify.japan-data-mcp/japan-data-mcp",
+     "app.netlify.kinetik-agents/gpu-optimizer",
+     "app.netlify.kinetik-agents/rescue",
      "app.netlify.kitchen-pass/chef",
      "app.netlify.meinlem/nexo",
      "app.netlify.meinlem2/nexo",
      "app.netlify.micropay-test-suite/micropay-test-suite",
-     "app.netlify.monimaker-tools/monimaker",
-     "app.netlify.penny-link-preview/link-tools",
-     "app.netlify.shigoto-dogu/order-eval",
-     "app.netlify.tenderdelta/tenders",
-     "app.netlify.thechesscoach/chess-coach",
-     "app.netlify.uncork/uncork",
-     "app.netlify.x402-preflight-grokbot/usdc-rpc-reference"
+     "app.netlify.momochecks/batch-check",
+     "app.netlify.monimaker-tools/monimaker"
     ]
    },
    "catalog": {
@@ -2776,7 +2791,7 @@
      "url": "https://developers.cloudflare.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 18799
+     "chars": 18354
     }
    ],
    "registry": {
@@ -2787,6 +2802,9 @@
     "other_entries": [
      "com.jojapi/bypass-cloudflare-api",
      "com.jojapi/cloudflare-solver",
+     "com.mcpstamp.www/cloudflare-ip-ranges",
+     "com.mcpstamp.www/cloudflare-status-edge-sla",
+     "com.mcpstamp.www/cloudflare-waf-zero-trust",
      "com.trycloudflare.annotated-lot-operational-tourism/kai-agi",
      "com.trycloudflare.barrier-sought-lbs-reader/quotes",
      "com.trycloudflare.candy-josh-writers-balance/yultrace-audit",
@@ -2795,6 +2813,17 @@
      "com.trycloudflare.clients-involving-billion-headers/agent-web-actions",
      "com.trycloudflare.clients-involving-billion-headers/ai-video-generator",
      "com.trycloudflare.configurations-resource-newport-leaders/uptime-marketplace",
+     "com.trycloudflare.cook-inside-zus-multiple/handshake-test",
+     "com.trycloudflare.cook-inside-zus-multiple/rb5346",
+     "com.trycloudflare.cook-inside-zus-multiple/rb6199",
+     "com.trycloudflare.cook-inside-zus-multiple/rb9445",
+     "com.trycloudflare.cook-inside-zus-multiple/rb_p18549",
+     "com.trycloudflare.cook-inside-zus-multiple/rb_p18700",
+     "com.trycloudflare.cook-inside-zus-multiple/rb_p80",
+     "com.trycloudflare.cook-inside-zus-multiple/rebindX",
+     "com.trycloudflare.cook-inside-zus-multiple/redir307",
+     "com.trycloudflare.cook-inside-zus-multiple/redirint",
+     "com.trycloudflare.cook-inside-zus-multiple/redirpub",
      "com.trycloudflare.doe-calculation-consists-ipod/quotes",
      "com.trycloudflare.electron-quality-edge-chapter/ghost",
      "com.trycloudflare.emails-ship-peninsula-deliver/registry-verifier-target-a",
@@ -2807,17 +2836,8 @@
      "com.trycloudflare.manner-ends-conditional-biggest/uptime-marketplace",
      "com.trycloudflare.newark-commerce-standards-bye/uptime-marketplace",
      "com.trycloudflare.plates-spread-materials-optimum/agent-web-actions",
-     "com.trycloudflare.science-vacancies-contribute-recorders/uptime-marketplace",
-     "com.trycloudflare.supporters-result-promo-celebrity/mci-scout",
-     "com.trycloudflare.urgent-clean-occupied-catalogs/yultrace-audit",
-     "com.trycloudflare.urgent-clean-occupied-catalogs/yultrace-bounty-feed",
-     "com.trycloudflare.virtually-badge-trade-university/uptime-marketplace",
-     "dev.workers.apexlabs-cloudflare.pageguard/pageguard",
-     "dev.workers.apexlabs-cloudflare.pagetext/pagetext",
-     "dev.workers.apexlabs-cloudflare.phishhop/phishhop",
-     "dev.workers.boamp-agent-x402-cloudflare.agent-market-public/agent-market",
-     "io.github.ANAMIZED/x402-cloudflare-starter",
-     "io.github.Ayo-Fam/mcp-cloudflare-dns"
+     "com.trycloudflare.primarily-accepting-brief-warranty/cbprobe",
+     "com.trycloudflare.primarily-accepting-brief-warranty/ssrfprobe"
     ]
    },
    "catalog": {
@@ -2834,7 +2854,7 @@
    "corroboration": {
     "API key": false
    },
-   "evidence_chars": 18799
+   "evidence_chars": 18354
   },
   "65": {
    "id": 65,
@@ -2844,7 +2864,7 @@
      "url": "https://supabase.com/docs",
      "status": 200,
      "robots_ok": true,
-     "chars": 5599
+     "chars": 5338
     }
    ],
    "registry": {
@@ -2859,9 +2879,9 @@
      "io.github.Tthanh2k6/supabase-rls-check",
      "io.github.chaseakub/rattlecheck-supabase-migration-review",
      "io.github.mcp-dir/supabase-mcp",
+     "io.github.moveinfra/supabase-export",
      "io.github.mrfentmen/supabase-mcp",
-     "io.github.sadri-dridi/supabase-url-shape",
-     "io.github.tomodahinata/aegis-supabase-rls"
+     "io.github.sadri-dridi/supabase-url-shape"
     ]
    },
    "catalog": {
@@ -2879,7 +2899,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 5599
+   "evidence_chars": 5338
   },
   "66": {
    "id": 66,
@@ -2938,7 +2958,7 @@
      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 69023
+     "chars": 68983
     }
    ],
    "registry": {
@@ -2948,6 +2968,7 @@
     ],
     "other_entries": [
      "app.universalmcp/snowflake",
+     "com.mcpstamp.www/snowflake-warehouse-credit-burn",
      "io.github.alphaparkinc/genpark-distributed-id-snowflake-generator-skill",
      "io.github.nsphung/mcp-snowflake-server",
      "io.github.sadri-dridi/snowflake-ok",
@@ -2975,7 +2996,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 85619
+   "evidence_chars": 85579
   },
   "68": {
    "id": 68,
@@ -2985,13 +3006,13 @@
      "url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
      "status": 200,
      "robots_ok": true,
-     "chars": 14183
+     "chars": 14201
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb",
      "status": 200,
      "robots_ok": true,
-     "chars": 664058
+     "chars": 717103
     }
    ],
    "registry": {
@@ -3018,7 +3039,7 @@
     "Other": true,
     "OAuth2": true
    },
-   "evidence_chars": 678242
+   "evidence_chars": 731305
   },
   "69": {
    "id": 69,
@@ -3028,7 +3049,7 @@
      "url": "https://docs.datadoghq.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 17840
+     "chars": 18139
     }
    ],
    "registry": {
@@ -3037,6 +3058,7 @@
     "other_entries": [
      "app.universalmcp/datadog",
      "com.mcparmory/datadog",
+     "com.mcpstamp.www/datadog-custom-metrics-trim",
      "io.github.TANTIOPE/datadog-mcp",
      "io.github.us-all/datadog",
      "io.usefulapi/datadog"
@@ -3057,7 +3079,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 17840
+   "evidence_chars": 18139
   },
   "70": {
    "id": 70,
@@ -3067,7 +3089,7 @@
      "url": "https://docs.sentry.io/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 2135
+     "chars": 2151
     }
    ],
    "registry": {
@@ -3076,13 +3098,18 @@
     "other_entries": [
      "com.0xpi.sdsentry/sds-lookup",
      "com.lihaila/dissentry",
+     "com.listingrail.pricesentry/pricesentry",
      "com.mcparmory/sentry",
+     "com.piracysentry/mcp-server",
      "com.regsentry/tracking-inspector",
      "com.srofia/sentryfi",
+     "com.vanwestpartners/marketsentry",
+     "gg.gamesentry/public",
      "io.github.14manj01/camsentry-mcp",
      "io.github.Humanleap/sentrydock",
      "io.github.Jackxiaozhiren/datasentry",
      "io.github.Lihaila/dissentry",
+     "io.github.RakTikoo/skillsentry",
      "io.github.Roshan6335/mcpsentry",
      "io.github.bricksentry/bricksentry"
     ]
@@ -3102,7 +3129,7 @@
     "API key": false,
     "OAuth2": false
    },
-   "evidence_chars": 2135
+   "evidence_chars": 2151
   },
   "71": {
    "id": 71,
@@ -3122,6 +3149,7 @@
     ],
     "other_entries": [
      "ai.smithery/smithery-notion",
+     "app.notionscheduler/notionscheduler",
      "com.foreverworks/notion",
      "com.insightfulpipe/notion",
      "com.mcparmory/notion",
@@ -3209,7 +3237,7 @@
      "url": "https://developers.linear.app",
      "status": 200,
      "robots_ok": true,
-     "chars": 1601
+     "chars": 1500
     }
    ],
    "registry": {
@@ -3220,6 +3248,7 @@
     "other_entries": [
      "ai.collinearity/collinearity",
      "co.civai.nova/mcp-linear",
+     "com.linearbits/linearbits",
      "dev.wirecat/linear-cli",
      "io.github.AlterAIDev/linear-mcp",
      "io.github.Evozim/linear-broker",
@@ -3250,7 +3279,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 1601
+   "evidence_chars": 1500
   },
   "74": {
    "id": 74,
@@ -3261,7 +3290,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 393,
-     "browser_chars": 1358
+     "browser_chars": 1337
     }
    ],
    "registry": {
@@ -3296,7 +3325,7 @@
     "OAuth2": false,
     "Basic": false
    },
-   "evidence_chars": 1358
+   "evidence_chars": 1337
   },
   "75": {
    "id": 75,
@@ -3391,7 +3420,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=clickup",
      "status": 200,
      "robots_ok": true,
-     "chars": 33116
+     "chars": 35504
     }
    ],
    "registry": {
@@ -3425,7 +3454,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 33897
+   "evidence_chars": 36285
   },
   "78": {
    "id": 78,
@@ -3567,7 +3596,7 @@
      "url": "https://stripe.com/docs/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 9375
+     "chars": 9416
     },
     {
      "url": "https://docs.stripe.com/mcp",
@@ -3582,9 +3611,11 @@
      "com.stripe/mcp"
     ],
     "other_entries": [
+     "ai.homouniversalis/sovereign-commerce-x402-mpp-escrow-pacioli-agentic-payments-kya-mandate-usdc-stripe-tempo",
      "app.universalmcp/stripe",
      "app.vercel.stripecheckup/stripecheckup",
      "com.insightfulpipe/stripe",
+     "com.mcpstamp.www/stripe-processing-fee-optimizer",
      "eu.nordicmcp/stripe",
      "io.github.AlterAIDev/stripe-mcp",
      "io.github.CSOAI-ORG/meok-stripe-acp-checkout-mcp",
@@ -3597,9 +3628,11 @@
      "io.github.mcp-dir/stripe-mcp",
      "io.github.mrfentmen/stripe-mcp",
      "io.github.pipeworx-io/stripe_connect",
+     "io.github.qordjr2037-ctrl/stripe-mrr-cohort-mcp",
      "io.github.rafaelcg/stripekit",
      "io.github.robinafaruqia/stripe-mcp",
      "io.github.theluckystrike/stripe-billing",
+     "io.sslip.224.106.8.185.4eok/stripe-mrr-cohort-mcp",
      "io.usefulapi/stripe",
      "org.nodexi/quickbooks-qbo-stripe-reconciliation",
      "org.nodexi/stripe-payout-amex-quicken-bank-csv"
@@ -3620,7 +3653,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 24055
+   "evidence_chars": 24096
   },
   "82": {
    "id": 82,
@@ -3674,7 +3707,7 @@
      "status": 202,
      "robots_ok": true,
      "chars": 0,
-     "browser_chars": 31760
+     "browser_chars": 31581
     }
    ],
    "registry": {
@@ -3685,6 +3718,7 @@
      "io.github.Alejandrehl/kainext-binance-mcp",
      "io.github.Evozim/binance-orderbook-mcp",
      "io.github.KumailQazi/krmaazha-binance-mcp",
+     "io.github.axeautomate1-ui/binance-liquidation-price",
      "io.github.junct-bot/binance-mcp",
      "io.github.mrfentmen/binance-market-mcp",
      "io.github.pipeworx-io/binance-spot",
@@ -3707,7 +3741,7 @@
    "corroboration": {
     "Other": true
    },
-   "evidence_chars": 31760
+   "evidence_chars": 31581
   },
   "84": {
    "id": 84,
@@ -3807,16 +3841,14 @@
      "ai.logistify/quickbooks-desktop",
      "ai.ototo/quickbooks",
      "com.atesensoftware/xero-quickbooks",
+     "com.beiinghuman/quickbooks-desktop",
      "com.caribooks/quickbooks",
      "com.devart/mcp-quickbooks",
      "com.kipper/quickbooks",
      "com.ledgercrossing/quickbooks-desktop",
      "com.ledgerhand/quickbooks",
      "com.qubesync/quickbooks-desktop-api",
-     "com.zenofirm/quickbooks-desktop",
-     "finance.zeno.mcp/quickbooks-csv-to-qbo",
-     "io.github.NyxToolsDev/quickbooks-mcp-server",
-     "io.github.Servosity/quickbooks-mcp"
+     "com.zenofirm/quickbooks-desktop"
     ]
    },
    "catalog": {
@@ -3856,15 +3888,14 @@
      "com.getboxkite/xero-backup-export",
      "com.kipper/xero",
      "com.pilot.meridian/xero-connector",
+     "com.radarbg/xero-qbo-reconciliation",
      "io.github.Servosity/xero-mcp",
      "io.github.WYRE-AI/xero-mcp",
      "io.github.Xerolo44/rpgmaker-mv-mcp",
      "io.github.asklokesh/xero-mcp-server",
      "io.github.codespar/mcp-xero",
      "io.github.mindstone/mcp-server-xero",
-     "io.github.pipeworx-io/xero",
-     "io.github.ryanzambrano/pixero",
-     "io.github.wyre-technology/xero-mcp"
+     "io.github.pipeworx-io/xero"
     ]
    },
    "catalog": {
@@ -3937,6 +3968,7 @@
      "ai.adramp/google-ads",
      "com.framplates/framplates",
      "com.mcparmory/ramp",
+     "com.mcpstamp.www/fedramp-moderate-control-gap",
      "com.mergeramp/mergeramp",
      "com.mudko/onramperx",
      "com.ontoramp/decision-intelligence",
@@ -3949,8 +3981,7 @@
      "dev.cotlet/workramp",
      "dev.rampify/rampify-mcp",
      "io.github.CloudCorpRecords/diagramport",
-     "io.github.KevinRabun/FedRAMP20xMCP",
-     "io.github.Ramp-Jet/mothermachine"
+     "io.github.KevinRabun/FedRAMP20xMCP"
     ]
    },
    "catalog": {
@@ -4057,7 +4088,7 @@
      "url": "https://mcpservers.org/remote-mcp-servers/otter-ai",
      "status": 200,
      "robots_ok": true,
-     "chars": 4344
+     "chars": 4253
     }
    ],
    "registry": {
@@ -4088,7 +4119,7 @@
     "OAuth2": true,
     "API key": true
    },
-   "evidence_chars": 22576
+   "evidence_chars": 22485
   },
   "93": {
    "id": 93,
@@ -4104,7 +4135,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fathom",
      "status": 200,
      "robots_ok": true,
-     "chars": 31775
+     "chars": 31477
     }
    ],
    "registry": {
@@ -4120,6 +4151,7 @@
      "io.github.agencyenterprise/fathom-mcp-server",
      "io.github.fathomise/mailfathom",
      "io.github.mindstone/mcp-server-fathom",
+     "io.github.mioku50/fathom-base-oracle",
      "io.github.sadri-dridi/fathom-m",
      "io.github.sadri-dridi/fathom-to-m",
      "io.usefulapi/fathom-analytics"
@@ -4140,7 +4172,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 32897
+   "evidence_chars": 32599
   },
   "94": {
    "id": 94,
@@ -4284,7 +4316,7 @@
      "url": "https://higgsfield.ai/cli",
      "status": 200,
      "robots_ok": true,
-     "chars": 7774
+     "chars": 7809
     }
    ],
    "registry": {
@@ -4312,7 +4344,7 @@
     "API key": true,
     "OAuth2": false
    },
-   "evidence_chars": 7774
+   "evidence_chars": 7809
   },
   "98": {
    "id": 98,
@@ -4328,7 +4360,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mermaid",
      "status": 200,
      "robots_ok": true,
-     "chars": 27423
+     "chars": 26874
     }
    ],
    "registry": {
@@ -4356,7 +4388,7 @@
     ]
    },
    "corroboration": {},
-   "evidence_chars": 37365
+   "evidence_chars": 36816
   },
   "99": {
    "id": 99,
@@ -4366,7 +4398,7 @@
      "url": "https://transcriptapi.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 15115
+     "chars": 15066
     }
    ],
    "registry": {
@@ -4389,7 +4421,7 @@
     "API key": true,
     "OAuth2": true
    },
-   "evidence_chars": 15115
+   "evidence_chars": 15066
   },
   "100": {
    "id": 100,
@@ -4412,6 +4444,7 @@
      "com.grain64.friction/friction",
      "com.grain64.leaklens/leaklens",
      "com.grain64.qrcodesandshort/qr",
+     "com.grain64.screenrecorder/screenrecorder",
      "com.grain64.sitecite/sitecite",
      "com.grain64/clearbar",
      "com.grain64/friction",

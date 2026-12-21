@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "author": "V. Hemanth Kumar",
   "repo": "https://github.com/hemanthkumar1012/composio-app-research"
  },
@@ -181,7 +181,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pipedrive",
      "status": 200,
      "robots_ok": true,
-     "chars": 45011
+     "chars": 47003
     }
    ],
    "corroboration": {
@@ -471,7 +471,7 @@
      "url": "https://www.close.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 21862
+     "chars": 22215
     }
    ],
    "corroboration": {
@@ -691,11 +691,11 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35468
+     "chars": 35480
     }
    ],
    "corroboration": {
-    "OAuth2": false,
+    "OAuth2": true,
     "Basic": false
    },
    "pass1": {
@@ -814,13 +814,13 @@
      "url": "https://developers.freshdesk.com/api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 620836
+     "chars": 623088
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk",
      "status": 200,
      "robots_ok": true,
-     "chars": 35918
+     "chars": 37068
     }
    ],
    "corroboration": {
@@ -881,7 +881,7 @@
      "url": "https://dev.frontapp.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 10464
+     "chars": 10470
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=front",
@@ -939,7 +939,7 @@
      "url": "https://docs.usepylon.com/pylon-docs/developer/api.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 3400
+     "chars": 3725
     }
    ],
    "corroboration": {
@@ -990,7 +990,7 @@
      "url": "https://www.liveagent.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 18573
+     "chars": 18538
     }
    ],
    "corroboration": {
@@ -1050,7 +1050,7 @@
      "url": "https://www.plain.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 17943
+     "chars": 18101
     }
    ],
    "corroboration": {
@@ -1162,7 +1162,7 @@
      "url": "https://developers.gorgias.com/docs/authentication",
      "status": 200,
      "robots_ok": true,
-     "chars": 4309
+     "chars": 4307
     }
    ],
    "corroboration": {
@@ -1274,7 +1274,7 @@
      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
      "status": 200,
      "robots_ok": true,
-     "chars": 21293
+     "chars": 21553
     }
    ],
    "corroboration": {
@@ -1328,7 +1328,7 @@
      "url": "https://www.twilio.com/docs/usage/requests-to-twilio",
      "status": 200,
      "robots_ok": true,
-     "chars": 19619
+     "chars": 19642
     },
     {
      "url": "https://www.twilio.com/docs/ai/mcp",
@@ -1406,7 +1406,7 @@
      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
      "status": 200,
      "robots_ok": true,
-     "chars": 13113
+     "chars": 14175
     }
    ],
    "corroboration": {
@@ -1688,7 +1688,7 @@
      "url": "https://developers.facebook.com/docs/whatsapp",
      "status": 200,
      "robots_ok": true,
-     "chars": 13000
+     "chars": 13067
     }
    ],
    "corroboration": {
@@ -1812,7 +1812,7 @@
      "url": "https://developer.vonage.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 9147
+     "chars": 8375
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage",
@@ -1883,7 +1883,7 @@
      "url": "https://developers.google.com/google-ads/api/docs/start",
      "status": 200,
      "robots_ok": true,
-     "chars": 12783
+     "chars": 12556
     }
    ],
    "corroboration": {
@@ -1936,7 +1936,7 @@
      "url": "https://developers.facebook.com/docs/marketing-apis",
      "status": 200,
      "robots_ok": true,
-     "chars": 26570
+     "chars": 26592
     }
    ],
    "corroboration": {
@@ -1994,7 +1994,7 @@
      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers",
      "status": 200,
      "robots_ok": true,
-     "chars": 4353
+     "chars": 4411
     }
    ],
    "corroboration": {
@@ -2191,7 +2191,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=klaviyo",
      "status": 200,
      "robots_ok": true,
-     "chars": 14463
+     "chars": 15434
     }
    ],
    "corroboration": {
@@ -2453,7 +2453,7 @@
      "url": "https://sendgrid.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 9607
+     "chars": 9478
     }
    ],
    "corroboration": {
@@ -2559,7 +2559,7 @@
      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
      "status": 200,
      "robots_ok": true,
-     "chars": 5866
+     "chars": 5870
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce",
@@ -2619,7 +2619,7 @@
      "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
      "status": 200,
      "robots_ok": true,
-     "chars": 38307
+     "chars": 38077
     }
    ],
    "corroboration": {
@@ -2855,7 +2855,7 @@
      "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid.md",
      "status": 200,
      "robots_ok": true,
-     "chars": 4232
+     "chars": 4102
     }
    ],
    "corroboration": {
@@ -2918,7 +2918,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 5,
-     "browser_chars": 135541
+     "browser_chars": 135979
     }
    ],
    "corroboration": {
@@ -3148,7 +3148,7 @@
      "url": "https://seranking.com/api.html",
      "status": 200,
      "robots_ok": true,
-     "chars": 22101
+     "chars": 22230
     }
    ],
    "corroboration": {
@@ -3231,7 +3231,7 @@
      "url": "https://docs.ahrefs.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 3516
+     "chars": 4514
     }
    ],
    "corroboration": {
@@ -3291,7 +3291,7 @@
      "url": "https://docs.mrscraper.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 6008
+     "chars": 6141
     }
    ],
    "corroboration": {
@@ -3409,7 +3409,7 @@
      "url": "https://firecrawl.dev",
      "status": 200,
      "robots_ok": true,
-     "chars": 25728
+     "chars": 26076
     }
    ],
    "corroboration": {
@@ -3460,7 +3460,7 @@
      "url": "https://brightdata.com",
      "status": 200,
      "robots_ok": true,
-     "chars": 13251
+     "chars": 13225
     }
    ],
    "corroboration": {
@@ -3513,7 +3513,7 @@
      "url": "https://github.com/sherlock-project/sherlock",
      "status": 200,
      "robots_ok": true,
-     "chars": 7044
+     "chars": 7384
     }
    ],
    "corroboration": {},
@@ -3562,7 +3562,7 @@
      "url": "https://www.waterfall.io/",
      "status": 200,
      "robots_ok": true,
-     "chars": 8410
+     "chars": 8336
     }
    ],
    "corroboration": {
@@ -3613,7 +3613,7 @@
      "url": "https://www.clay.com/pricing",
      "status": 200,
      "robots_ok": true,
-     "chars": 24907
+     "chars": 24888
     }
    ],
    "corroboration": {
@@ -3715,7 +3715,7 @@
      "url": "https://docs.github.com/rest",
      "status": 200,
      "robots_ok": true,
-     "chars": 5843
+     "chars": 5861
     }
    ],
    "corroboration": {
@@ -3771,13 +3771,13 @@
      "url": "https://vercel.com/docs/rest-api",
      "status": 200,
      "robots_ok": true,
-     "chars": 77297
+     "chars": 82149
     },
     {
      "url": "https://vercel.com/docs/mcp/vercel-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 24152
+     "chars": 24211
     }
    ],
    "corroboration": {
@@ -3895,7 +3895,7 @@
      "url": "https://developers.cloudflare.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 18799
+     "chars": 18354
     }
    ],
    "corroboration": {
@@ -3948,7 +3948,7 @@
      "url": "https://supabase.com/docs",
      "status": 200,
      "robots_ok": true,
-     "chars": 5599
+     "chars": 5338
     }
    ],
    "corroboration": {
@@ -4069,7 +4069,7 @@
      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
      "status": 200,
      "robots_ok": true,
-     "chars": 69023
+     "chars": 68983
     }
    ],
    "corroboration": {
@@ -4133,13 +4133,13 @@
      "url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
      "status": 200,
      "robots_ok": true,
-     "chars": 14183
+     "chars": 14201
     },
     {
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb",
      "status": 200,
      "robots_ok": true,
-     "chars": 664058
+     "chars": 717103
     }
    ],
    "corroboration": {
@@ -4201,7 +4201,7 @@
      "url": "https://docs.datadoghq.com/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 17840
+     "chars": 18139
     }
    ],
    "corroboration": {
@@ -4255,7 +4255,7 @@
      "url": "https://docs.sentry.io/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 2135
+     "chars": 2151
     }
    ],
    "corroboration": {
@@ -4448,7 +4448,7 @@
      "url": "https://developers.linear.app",
      "status": 200,
      "robots_ok": true,
-     "chars": 1601
+     "chars": 1500
     }
    ],
    "corroboration": {
@@ -4501,7 +4501,7 @@
      "status": 200,
      "robots_ok": true,
      "chars": 393,
-     "browser_chars": 1358
+     "browser_chars": 1337
     }
    ],
    "corroboration": {
@@ -4677,7 +4677,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=clickup",
      "status": 200,
      "robots_ok": true,
-     "chars": 33116
+     "chars": 35504
     }
    ],
    "corroboration": {
@@ -4914,7 +4914,7 @@
      "url": "https://stripe.com/docs/api",
      "status": 200,
      "robots_ok": true,
-     "chars": 9375
+     "chars": 9416
     },
     {
      "url": "https://docs.stripe.com/mcp",
@@ -5042,7 +5042,7 @@
      "status": 202,
      "robots_ok": true,
      "chars": 0,
-     "browser_chars": 31760
+     "browser_chars": 31581
     }
    ],
    "corroboration": {
@@ -5584,7 +5584,7 @@
      "url": "https://mcpservers.org/remote-mcp-servers/otter-ai",
      "status": 200,
      "robots_ok": true,
-     "chars": 4344
+     "chars": 4253
     }
    ],
    "corroboration": {
@@ -5666,7 +5666,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fathom",
      "status": 200,
      "robots_ok": true,
-     "chars": 31775
+     "chars": 31477
     }
    ],
    "corroboration": {
@@ -5944,7 +5944,7 @@
      "url": "https://higgsfield.ai/cli",
      "status": 200,
      "robots_ok": true,
-     "chars": 7774
+     "chars": 7809
     }
    ],
    "corroboration": {
@@ -6033,7 +6033,7 @@
      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mermaid",
      "status": 200,
      "robots_ok": true,
-     "chars": 27423
+     "chars": 26874
     }
    ],
    "corroboration": {},
@@ -6102,7 +6102,7 @@
      "url": "https://transcriptapi.com/",
      "status": 200,
      "robots_ok": true,
-     "chars": 15115
+     "chars": 15066
     }
    ],
    "corroboration": {
@@ -7280,9 +7280,9 @@
   "fetched_rows": 66,
   "sweep": {
    "meta": {
-    "generated": "2026-12-14T19:09:48Z",
+    "generated": "2026-12-21T10:31:34Z",
     "runner": "github-actions",
-    "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/49368578500",
+    "run_url": "https://github.com/hemanthkumar1012/composio-app-research/actions/runs/50780615024",
     "browser_rendered": 5
    },
    "links_total": 131,
@@ -7313,7 +7313,7 @@
      "id": 48,
      "app": "Gumroad",
      "url": "https://gumroad.com/api",
-     "chars": 135541
+     "chars": 135979
     },
     {
      "id": 72,
@@ -7325,13 +7325,13 @@
      "id": 74,
      "app": "Jira",
      "url": "https://developer.atlassian.com",
-     "chars": 1358
+     "chars": 1337
     },
     {
      "id": 83,
      "app": "Binance",
      "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
-     "chars": 31760
+     "chars": 31581
     }
    ],
    "catalog": [
@@ -7910,7 +7910,7 @@
     }
    ],
    "corr_claims": 148,
-   "corr_hits": 104,
+   "corr_hits": 105,
    "uncorroborated": [
     {
      "id": 4,
@@ -7930,11 +7930,6 @@
     {
      "id": 7,
      "app": "Zoho CRM",
-     "auth": "OAuth2"
-    },
-    {
-     "id": 11,
-     "app": "Zendesk",
      "auth": "OAuth2"
     },
     {
